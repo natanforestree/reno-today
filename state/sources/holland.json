@@ -1,82 +1,6 @@
 {
- "at": "2026-11-29T06:30:37Z",
+ "at": "2026-11-29T09:30:32Z",
  "events": [
-  {
-   "id": "holland:97040",
-   "title": "Nov Photo Walk w/ Vale Schmitz",
-   "start": "2026-11-28T14:00:00-08:00",
-   "end": "2026-11-28T15:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Holland Project",
-    "address": "140 Vesta St, Reno, NV, 89502",
-    "lat": 39.50964,
-    "lon": -119.80367
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 8.0,
-    "max": 8.0
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "holland",
-     "url": "https://hollandreno.org/events/nov-photo-walk/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "workshops"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": true,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
-  {
-   "id": "holland:97305",
-   "title": "Your Punk Rock, Our Friendship: Ashe’s Celebration of Life w/ shortstop, Day Hike, Wretched Self",
-   "start": "2026-11-28T19:00:00-08:00",
-   "end": "2026-11-28T22:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Holland Project",
-    "address": "140 Vesta St, Reno, NV, 89502",
-    "lat": 39.50964,
-    "lon": -119.80367
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 5.0,
-    "max": 10.0
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "holland",
-     "url": "https://hollandreno.org/events/ashe/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "music"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": true,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "holland:97139",
    "title": "eighteen dogs (18dogs) Reception @ Cosmo’s Snack Bar",
@@ -175,6 +99,45 @@
     {
      "source": "holland",
      "url": "https://hollandreno.org/events/hi-dez-holiday-market/2026-12-05/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "live music",
+   "_tags": [
+    "art",
+    "community"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": true,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "holland:10005432",
+   "title": "Hi-Dez Holiday Market",
+   "start": "2026-12-06T10:00:00-08:00",
+   "end": "2026-12-06T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Holland Project",
+    "address": "140 Vesta St, Reno, NV, 89502",
+    "lat": 39.50964,
+    "lon": -119.80367
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 5.0,
+    "max": 5.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "holland",
+     "url": "https://hollandreno.org/events/hi-dez-holiday-market/2026-12-06/"
     }
    ],
    "lovingReno": null,

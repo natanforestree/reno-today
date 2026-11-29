@@ -1,44 +1,6 @@
 {
- "at": "2026-11-29T06:30:37Z",
+ "at": "2026-11-29T09:30:32Z",
  "events": [
-  {
-   "id": "unr:54251318807783",
-   "title": "Nevada @ UNLV Football Pregame Party",
-   "start": "2026-11-28T15:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Slice of Vegas Kitchen & Bar",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 40.0,
-    "max": 40.0
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/nevada-unlv-football-pregame-party"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "nevada alumni"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "unr:54418884287678",
    "title": "Women’s Basketball Game: Nugget Classic - Native American Heritage Day",
@@ -1161,6 +1123,240 @@
    "lovingReno": null,
    "_text": "Concert",
    "_tags": [
+    "school of music"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54223609803101",
+   "title": "EPIC Lab: Foam Fliers",
+   "start": "2026-12-05T09:00:00-08:00",
+   "end": "2026-12-05T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "William Pennington Engineering Building",
+    "address": "1664 North Virginia Street",
+    "lat": 39.5459,
+    "lon": -119.81944
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/epic-lab-foam-fliers"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "college of engineering",
+    "community outreach"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54612014195400",
+   "title": "Orvis School of Nursing Convocation Ceremony",
+   "start": "2026-12-05T09:00:00-08:00",
+   "end": "2026-12-05T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Joe Crowley Student Union (JCSU)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/orvis-school-of-nursing-convocation-ceremony"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "awards & recognition",
+    "commencement",
+    "orvis school of nursing"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54419193377251",
+   "title": "Winter Commencement Ceremony, 9am",
+   "start": "2026-12-05T09:00:00-08:00",
+   "end": "2026-12-05T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/winter-commencement-ceremony-9am"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "awards & recognition",
+    "college of agriculture, biotechnology & natural resources",
+    "college of engineering",
+    "college of science",
+    "commencement",
+    "observances & celebrations",
+    "reynolds school of journalism",
+    "school of social work"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54427376128381",
+   "title": "Intro to Rug Tufting",
+   "start": "2026-12-05T13:00:00-08:00",
+   "end": "2026-12-05T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Innevation Center (IC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 130.0,
+    "max": 130.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/intro-to-rug-tufting-6526"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "arts & culture",
+    "r&i: innevation center"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54419213908160",
+   "title": "Winter Commencement Ceremony, 2pm",
+   "start": "2026-12-05T14:00:00-08:00",
+   "end": "2026-12-05T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/winter-commencement-ceremony-2pm"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "awards & recognition",
+    "college of business",
+    "college of education and human development",
+    "college of liberal arts",
+    "commencement",
+    "observances & celebrations",
+    "orvis school of nursing"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:53754084960064",
+   "title": "Apex: Takács Quartet",
+   "start": "2026-12-05T19:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Harlan O. & Barbara R. Hall Recital Hall",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 40.0,
+    "max": 40.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/apex-takacs-quartet"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "Concerts",
+   "_tags": [
+    "apex concerts",
     "school of music"
    ],
    "_family": false,

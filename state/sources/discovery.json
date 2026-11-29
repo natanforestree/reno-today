@@ -1,42 +1,6 @@
 {
- "at": "2026-11-29T06:30:37Z",
+ "at": "2026-11-29T09:30:32Z",
  "events": [
-  {
-   "id": "discovery:43085",
-   "title": "Turkey Catapults",
-   "start": "2026-11-28T10:30:00-08:00",
-   "end": "2026-11-28T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Discovery",
-    "address": "490 S. Center Street, Reno, NV, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "discovery",
-     "url": "https://nvdm.org/event/turkey-catapults-2026-11-28/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "hands-on activity",
-    "maker project"
-   ],
-   "_family": true,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "discovery:43086",
    "title": "Turkey Catapults",
@@ -166,6 +130,42 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/fly-through-bird-houses-2026-12-05/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "hands-on activity",
+    "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43098",
+   "title": "Fly-through Bird Houses",
+   "start": "2026-12-06T10:30:00-08:00",
+   "end": "2026-12-06T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/fly-through-bird-houses-2026-12-06/"
     }
    ],
    "lovingReno": null,
