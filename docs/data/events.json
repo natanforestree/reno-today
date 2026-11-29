@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:30:31Z",
+ "generatedAt": "2026-11-29T15:30:36Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -7586,6 +7586,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:10710990",
+   "title": "Family Games Day",
+   "start": "2026-12-06T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710990"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:117006",
    "title": "Breakfast with Santa – Heavenly Holidays",
    "start": "2026-12-06T08:00:00-08:00",
@@ -7885,6 +7915,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:14216302",
+   "title": "Sunday Funday",
+   "start": "2026-12-06T11:00:00-08:00",
+   "end": "2026-12-06T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14216302"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:244430",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-06T12:00:00-08:00",
@@ -7966,6 +8026,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tea-with-an-edge-at-edge-restaurant-lounge/2026-12-06/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17050499",
+   "title": "Chats & Charlas",
+   "start": "2026-12-06T14:00:00-08:00",
+   "end": "2026-12-06T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17050499"
     }
    ],
    "lovingReno": null
@@ -8056,6 +8146,127 @@
     {
      "source": "carson",
      "url": "https://visitcarsoncity.com/events/wild-horse-childrens-theater-presents-disneys-newsies-jr/2026-12-06/1/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17677357",
+   "title": "CONNECTIONS Central",
+   "start": "2026-12-06T14:30:00-08:00",
+   "end": "2026-12-06T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677357"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18023818",
+   "title": "Holiday Craft for Adults",
+   "start": "2026-12-06T14:30:00-08:00",
+   "end": "2026-12-06T15:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18023818"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17861073",
+   "title": "Erika Paul & David Aller: The Evolution of the Christmas Carol",
+   "start": "2026-12-06T15:00:00-08:00",
+   "end": "2026-12-06T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17861073"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17861071",
+   "title": "Poetry and Pan Dulce Poetry Workshop with City of Reno Poet Laureate, Elisa Garcia",
+   "start": "2026-12-06T15:00:00-08:00",
+   "end": "2026-12-06T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17861071"
     }
    ],
    "lovingReno": null
