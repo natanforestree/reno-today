@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T18:30:32Z",
+ "generatedAt": "2026-11-30T21:30:41Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -1164,32 +1164,6 @@
    "lovingReno": null
   },
   {
-   "id": "wolfpack:vcal_14255-nevadawolfpack.com",
-   "title": "Nevada Women's Basketball vs Washington State",
-   "start": "2026-12-01T18:00:00-08:00",
-   "end": "2026-12-01T20:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Lawlor Events Center",
-    "address": "Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "wolfpack",
-     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14255&sport_id=9"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "library:17884848",
    "title": "Retro Radio Dolls: A Retro Radio Dolls Christmas Celebration",
    "start": "2026-12-01T18:00:00-08:00",
@@ -1213,6 +1187,39 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17884848"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "unr:54657558811983",
+   "title": "Women's Basketball vs. Washington State",
+   "start": "2026-12-01T18:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/womens-basketball-vs-washington-state"
+    },
+    {
+     "source": "wolfpack",
+     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14255&sport_id=9"
     }
    ],
    "lovingReno": null
@@ -2408,15 +2415,15 @@
    "lovingReno": null
   },
   {
-   "id": "wolfpack:vcal_14228-nevadawolfpack.com",
-   "title": "Nevada Men's Basketball vs Pacific",
+   "id": "unr:54657806115960",
+   "title": "Nevada Men's Basketball vs. Pacific",
    "start": "2026-12-02T19:00:00-08:00",
-   "end": "2026-12-02T21:00:00-08:00",
+   "end": null,
    "allDay": false,
    "ongoing": false,
    "venue": {
-    "name": "Lawlor Events Center",
-    "address": "Reno, NV",
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
     "lat": null,
     "lon": null
    },
@@ -2426,6 +2433,10 @@
    "tier": "general",
    "hints": [],
    "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/nevada-mens-basketball-vs-pacific"
+    },
     {
      "source": "wolfpack",
      "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14228&sport_id=4"
@@ -5155,6 +5166,34 @@
    "lovingReno": null
   },
   {
+   "id": "unr:54223609803101",
+   "title": "EPIC Lab: Foam Fliers",
+   "start": "2026-12-05T09:00:00-08:00",
+   "end": "2026-12-05T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "William Pennington Engineering Building",
+    "address": "1664 North Virginia Street",
+    "lat": 39.5459,
+    "lon": -119.81944
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/epic-lab-foam-fliers"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "carson:10006427",
    "title": "Hidden Treasures Gift Shop Holiday Craft Sale",
    "start": "2026-12-05T09:00:00-08:00",
@@ -5927,6 +5966,37 @@
    "lovingReno": null
   },
   {
+   "id": "carson:10006449",
+   "title": "Sierra Nevada Ballet | Peanutcracker: The Story in a Nutshell",
+   "start": "2026-12-05T14:00:00-08:00",
+   "end": "2026-12-05T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Carson City Community Center’s Bob Boldrick Theater",
+    "address": "851 E. William Street, Carson City, NV, 89701",
+    "lat": 39.16966,
+    "lon": -119.76016
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": {
+    "min": 15.0,
+    "max": 15.0
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/sierra-nevada-ballet-peanutcracker-the-story-in-a-nutshell/2026-12-05/1/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "carson:10006414",
    "title": "Wild Horse Children’s Theater Presents Disney’s Newsies, Jr.",
    "start": "2026-12-05T14:00:00-08:00",
@@ -6007,6 +6077,37 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/live-music-at-the-grove-on-the-lake/2026-12-05/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "carson:10006450",
+   "title": "Sierra Nevada Ballet | Peanutcracker: The Story in a Nutshell",
+   "start": "2026-12-05T16:00:00-08:00",
+   "end": "2026-12-05T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Carson City Community Center’s Bob Boldrick Theater",
+    "address": "851 E. William Street, Carson City, NV, 89701",
+    "lat": 39.16966,
+    "lon": -119.76016
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": {
+    "min": 15.0,
+    "max": 15.0
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/sierra-nevada-ballet-peanutcracker-the-story-in-a-nutshell/2026-12-05/2/"
     }
    ],
    "lovingReno": null
@@ -7880,6 +7981,157 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/lakeside-laughs-comedy-club-at-caesars-republic/2026-12-06/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17677367",
+   "title": "American Mahjong",
+   "start": "2026-12-07T10:00:00-08:00",
+   "end": "2026-12-07T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677367"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17038698",
+   "title": "Baby Social",
+   "start": "2026-12-07T10:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17038698"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:14579402",
+   "title": "Family Story Time",
+   "start": "2026-12-07T10:30:00-08:00",
+   "end": "2026-12-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14579402"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17534510",
+   "title": "Baby Story Time",
+   "start": "2026-12-07T10:45:00-08:00",
+   "end": "2026-12-07T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17534510"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17861077",
+   "title": "In-Tune Tales with Scot Marshall: \"How the Grinch Stole Christmas\" & Other Holiday Favorites",
+   "start": "2026-12-07T11:00:00-08:00",
+   "end": "2026-12-07T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17861077"
     }
    ],
    "lovingReno": null
