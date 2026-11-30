@@ -1,15 +1,15 @@
 {
- "at": "2026-11-30T06:30:37Z",
+ "at": "2026-11-30T09:30:31Z",
  "events": [
   {
-   "id": "wolfpack:vcal_14322-nevadawolfpack.com",
-   "title": "Nevada Women's Swimming & Diving vs UNLV",
-   "start": "2026-10-29T17:00:00-07:00",
-   "end": "2026-10-29T20:00:00-07:00",
-   "allDay": false,
+   "id": "wolfpack:vcal_14290-nevadawolfpack.com",
+   "title": "Nevada Women's Cross Country vs Credit Union One Mountain West Cross Country Championships",
+   "start": "2026-10-30T00:00:00-07:00",
+   "end": null,
+   "allDay": true,
    "ongoing": false,
    "venue": {
-    "name": "Lombardi Pool",
+    "name": null,
     "address": "Reno, NV",
     "lat": null,
     "lon": null
@@ -22,42 +22,7 @@
    "links": [
     {
      "source": "wolfpack",
-     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14322&sport_id=14"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "sports"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
-  {
-   "id": "wolfpack:vcal_14136-nevadawolfpack.com",
-   "title": "Nevada Women's Volleyball vs Wyoming",
-   "start": "2026-10-29T18:00:00-07:00",
-   "end": "2026-10-29T20:00:00-07:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Virginia Street Gym",
-    "address": "Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "wolfpack",
-     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14136&sport_id=17"
+     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14290&sport_id=10"
     }
    ],
    "lovingReno": null,
@@ -93,41 +58,6 @@
     {
      "source": "wolfpack",
      "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14285&sport_id=1026"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "sports"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
-  {
-   "id": "wolfpack:vcal_14290-nevadawolfpack.com",
-   "title": "Nevada Women's Cross Country vs Credit Union One Mountain West Cross Country Championships",
-   "start": "2026-10-30T00:00:00-07:00",
-   "end": null,
-   "allDay": true,
-   "ongoing": false,
-   "venue": {
-    "name": null,
-    "address": "Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "wolfpack",
-     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14290&sport_id=10"
     }
    ],
    "lovingReno": null,
