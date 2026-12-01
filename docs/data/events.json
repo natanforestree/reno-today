@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T00:30:32Z",
+ "generatedAt": "2026-12-01T03:30:33Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -3679,37 +3679,6 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-03-2026/event/3900655AB9029E6C"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:53736056100258",
-   "title": "Jazz Ensemble I & II",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Nightingale Concert Hall",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 12.0,
-    "max": 12.0
-   },
-   "tier": "general",
-   "hints": [
-    "music"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/jazz-ensemble-i-ii-6912"
     }
    ],
    "lovingReno": null
