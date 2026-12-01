@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T18:30:36Z",
+ "generatedAt": "2026-12-01T21:30:32Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -3061,6 +3061,32 @@
    "lovingReno": null
   },
   {
+   "id": "southtahoe:239945",
+   "title": "Plates for Purpose Fundraiser with Semper Flies Foundation",
+   "start": "2026-12-03T17:00:00-08:00",
+   "end": "2026-12-03T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Cascade Kitchens",
+    "address": "1030 Tata Ln, South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/plates-for-purpose-fundraiser-at-cascade-kitchens/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "library:16648828",
    "title": "Reserva un bibliotecario",
    "start": "2026-12-03T17:00:00-08:00",
@@ -3248,6 +3274,37 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-03-2026/event/3900655AB9029E6C"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "unr:53736056100258",
+   "title": "Jazz Ensemble I & II",
+   "start": "2026-12-03T19:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nightingale Concert Hall",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 12.0,
+    "max": 12.0
+   },
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/jazz-ensemble-i-ii-6912"
     }
    ],
    "lovingReno": null
@@ -3534,34 +3591,6 @@
     {
      "source": "wolfpack",
      "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14220&sport_id=16"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:28494",
-   "title": "Opening Day at Kirkwood Mountain Resort",
-   "start": "2026-12-04T00:00:00-08:00",
-   "end": "2026-12-04T00:00:00-08:00",
-   "allDay": true,
-   "ongoing": false,
-   "venue": {
-    "name": "Kirkwood Mountain Resort",
-    "address": "1501 Kirkwood Meadows Drive, Kirkwood, CA, 95646",
-    "lat": 38.68459,
-    "lon": -120.06538
-   },
-   "area": "other",
-   "drive": null,
-   "price": null,
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/opening-day-at-kirkwood-mountain-resort/"
     }
    ],
    "lovingReno": null
@@ -4133,6 +4162,32 @@
     {
      "source": "unr",
      "url": "https://events.unr.edu/event/honors-college-convocation"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:223909",
+   "title": "Parents’ Date Night & Kids Movie Night at Cascade Kitchens",
+   "start": "2026-12-04T18:00:00-08:00",
+   "end": "2026-12-04T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Cascade Kitchens",
+    "address": "1030 Tata Ln, South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "little",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/parents-night-out-at-cascade-kitchens/"
     }
    ],
    "lovingReno": null

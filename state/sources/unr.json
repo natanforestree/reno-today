@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T18:30:36Z",
+ "at": "2026-12-01T21:30:32Z",
  "events": [
   {
    "id": "unr:54445171615833",
@@ -734,6 +734,46 @@
     "school of the arts",
     "university galleries",
     "university museum district"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:53736056100258",
+   "title": "Jazz Ensemble I & II",
+   "start": "2026-12-03T19:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nightingale Concert Hall",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 12.0,
+    "max": 12.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/jazz-ensemble-i-ii-6912"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "concert",
+   "_tags": [
+    "arts & culture",
+    "college of liberal arts",
+    "school of music"
    ],
    "_family": false,
    "_adult": false,
