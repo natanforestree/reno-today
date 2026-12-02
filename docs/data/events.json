@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T00:24:34Z",
+ "generatedAt": "2026-12-02T03:30:34Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -56,6 +56,36 @@
     {
      "source": "unr",
      "url": "https://events.unr.edu/event/giving-tree"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123972",
+   "title": "Book a Librarian",
+   "start": "2026-12-01T10:00:00-08:00",
+   "end": "2026-12-01T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123972"
     }
    ],
    "lovingReno": null
@@ -144,6 +174,36 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17017765"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17532233",
+   "title": "Baby Social",
+   "start": "2026-12-01T10:30:00-08:00",
+   "end": "2026-12-01T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17532233"
     }
    ],
    "lovingReno": null
@@ -264,36 +324,6 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17844744"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17532233",
-   "title": "Baby Social",
-   "start": "2026-12-01T11:00:00-08:00",
-   "end": "2026-12-01T11:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Northwest Reno Library",
-    "address": "2325 Robb Dr, Reno, NV 89523",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17532233"
     }
    ],
    "lovingReno": null
@@ -1136,6 +1166,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18123973",
+   "title": "Book a Librarian",
+   "start": "2026-12-02T10:00:00-08:00",
+   "end": "2026-12-02T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123973"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "library:17017786",
    "title": "Family Story Time",
    "start": "2026-12-02T10:15:00-08:00",
@@ -1346,6 +1406,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18123816",
+   "title": "Book a Librarian",
+   "start": "2026-12-02T11:00:00-08:00",
+   "end": "2026-12-02T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123816"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "library:18023748",
    "title": "English Conversation Group",
    "start": "2026-12-02T11:00:00-08:00",
@@ -1400,6 +1490,36 @@
     {
      "source": "reno",
      "url": "https://www.reno.gov/calendar"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18124276",
+   "title": "Book a Librarian",
+   "start": "2026-12-02T11:30:00-08:00",
+   "end": "2026-12-02T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18124276"
     }
    ],
    "lovingReno": null
@@ -1699,6 +1819,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18123898",
+   "title": "Book a Librarian",
+   "start": "2026-12-02T16:00:00-08:00",
+   "end": "2026-12-02T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123898"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "library:15241945",
    "title": "Crafternoon: Pom Pom Painting",
    "start": "2026-12-02T16:00:00-08:00",
@@ -1849,6 +1999,34 @@
    "lovingReno": null
   },
   {
+   "id": "library:18023752",
+   "title": "CANCELED Sparks and Spells: Dungeons & Dragons for Adults",
+   "start": "2026-12-02T17:00:00-08:00",
+   "end": "2026-12-02T19:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18023752"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "reno:302-202612021700",
    "title": "Open Swim - Tot Pool 5-7 PM",
    "start": "2026-12-02T17:00:00-08:00",
@@ -1901,34 +2079,6 @@
    "lovingReno": null
   },
   {
-   "id": "library:18023752",
-   "title": "Sparks and Spells: Dungeons & Dragons for Adults",
-   "start": "2026-12-02T17:00:00-08:00",
-   "end": "2026-12-02T19:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sparks Library",
-    "address": "1125 12th St, Sparks, NV 89431",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/18023752"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "library:17677403",
    "title": "D&D Club",
    "start": "2026-12-02T17:15:00-08:00",
@@ -1952,6 +2102,34 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17677403"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123937",
+   "title": "Book a Librarian",
+   "start": "2026-12-02T18:00:00-08:00",
+   "end": "2026-12-02T19:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123937"
     }
    ],
    "lovingReno": null
@@ -2240,6 +2418,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18123974",
+   "title": "Book a Librarian",
+   "start": "2026-12-03T10:00:00-08:00",
+   "end": "2026-12-03T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123974"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:225507",
    "title": "Tipsy Putt Events",
    "start": "2026-12-03T10:00:00-08:00",
@@ -2473,6 +2681,36 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17532331"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123817",
+   "title": "Book a Librarian",
+   "start": "2026-12-03T11:00:00-08:00",
+   "end": "2026-12-03T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123817"
     }
    ],
    "lovingReno": null
@@ -3591,6 +3829,36 @@
     {
      "source": "wolfpack",
      "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14220&sport_id=16"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123975",
+   "title": "Book a Librarian",
+   "start": "2026-12-04T10:00:00-08:00",
+   "end": "2026-12-04T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123975"
     }
    ],
    "lovingReno": null
@@ -7576,6 +7844,39 @@
    "lovingReno": null
   },
   {
+   "id": "library:18130489",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-07T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130489"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249981",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-07T00:00:00-08:00",
@@ -7657,6 +7958,36 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17677367"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123976",
+   "title": "Book a Librarian",
+   "start": "2026-12-07T10:00:00-08:00",
+   "end": "2026-12-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123976"
     }
    ],
    "lovingReno": null
@@ -7778,6 +8109,36 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17861077"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18124278",
+   "title": "Book a Librarian",
+   "start": "2026-12-07T11:30:00-08:00",
+   "end": "2026-12-07T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18124278"
     }
    ],
    "lovingReno": null
@@ -8041,6 +8402,39 @@
    }
   },
   {
+   "id": "library:18130490",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-08T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130490"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249982",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-08T00:00:00-08:00",
@@ -8064,6 +8458,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-08/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123977",
+   "title": "Book a Librarian",
+   "start": "2026-12-08T10:00:00-08:00",
+   "end": "2026-12-08T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123977"
     }
    ],
    "lovingReno": null
@@ -8187,6 +8611,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:17532234",
+   "title": "Baby Social",
+   "start": "2026-12-08T10:30:00-08:00",
+   "end": "2026-12-08T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17532234"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "library:17270314",
    "title": "Family Story Time",
    "start": "2026-12-08T10:30:00-08:00",
@@ -8277,36 +8731,6 @@
    "lovingReno": null
   },
   {
-   "id": "library:17532234",
-   "title": "Baby Social",
-   "start": "2026-12-08T11:00:00-08:00",
-   "end": "2026-12-08T11:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Northwest Reno Library",
-    "address": "2325 Robb Dr, Reno, NV 89523",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17532234"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "library:17270087",
    "title": "Book a Librarian",
    "start": "2026-12-08T11:00:00-08:00",
@@ -8332,6 +8756,36 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/17270087"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123818",
+   "title": "Book a Librarian",
+   "start": "2026-12-08T11:00:00-08:00",
+   "end": "2026-12-08T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123818"
     }
    ],
    "lovingReno": null
