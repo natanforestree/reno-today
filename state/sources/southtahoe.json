@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T03:30:34Z",
+ "at": "2026-12-02T06:30:39Z",
  "events": [
   {
    "id": "southtahoe:249975",
@@ -627,6 +627,42 @@
    ],
    "lovingReno": null,
    "_text": "wine tasting",
+   "_tags": [
+    "attractions",
+    "food & drink"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "southtahoe:245884",
+   "title": "Wine Tasting at the Idle Hour",
+   "start": "2026-12-03T16:00:00-08:00",
+   "end": "2026-12-03T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Idle Hour Wine Bar on the Lake",
+    "address": "3351 Lake Tahoe Blvd, South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/wine-tasting-at-the-idle-hour/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
    "_tags": [
     "attractions",
     "food & drink"
@@ -1742,6 +1778,45 @@
     "attractions",
     "free events",
     "music & dance"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "southtahoe:31488",
+   "title": "Skate Night at Kahle Community Center",
+   "start": "2026-12-05T17:00:00-08:00",
+   "end": "2026-12-05T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Kahle Community Center",
+    "address": "236 Kingsbury Grade, Stateline, NV, 89449",
+    "lat": 38.97019,
+    "lon": -119.93273
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/family-roller-skating-night-at-kahle-community-center/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "attractions",
+    "kids & families",
+    "local events",
+    "music & dance",
+    "sports"
    ],
    "_family": false,
    "_adult": false,
