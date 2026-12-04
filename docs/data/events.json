@@ -1,704 +1,7 @@
 {
- "generatedAt": "2026-12-04T06:30:31Z",
+ "generatedAt": "2026-12-04T09:30:32Z",
  "timezone": "America/Los_Angeles",
  "events": [
-  {
-   "id": "southtahoe:249977",
-   "title": "Heavenly Holidays Family Festival",
-   "start": "2026-12-03T00:00:00-08:00",
-   "end": "2026-12-03T23:59:59-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Heavenly Village",
-    "address": "1001 Heavenly Village Way, South Lake Tahoe, CA, 96150",
-    "lat": 38.95553,
-    "lon": -119.94316
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "wolfpack:vcal_14219-nevadawolfpack.com",
-   "title": "Nevada Women's Track & Field vs Silver State Invitational & Combined Event",
-   "start": "2026-12-03T00:00:00-08:00",
-   "end": null,
-   "allDay": true,
-   "ongoing": false,
-   "venue": {
-    "name": null,
-    "address": "Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "wolfpack",
-     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14219&sport_id=16"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:54614391878949",
-   "title": "Basque Memory on Paper",
-   "start": "2026-12-03T09:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": true,
-   "venue": {
-    "name": "Jon Bilbao Basque Library",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/basque-memory-on-paper"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "carson:10006426",
-   "title": "Hidden Treasures Gift Shop Holiday Craft Sale",
-   "start": "2026-12-03T09:00:00-08:00",
-   "end": "2026-12-03T16:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Carson City Senior Center",
-    "address": "911 Beverly Drive, Carson City, NV, 89706",
-    "lat": 39.17488,
-    "lon": -119.75934
-   },
-   "area": "carson",
-   "drive": "~35 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "carson",
-     "url": "https://visitcarsoncity.com/events/hidden-treasures-gift-shop-holiday-craft-sale/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "downtown:129554",
-   "title": "Pre-Holiday Artist in Action, Linda Parisi: Dark Shot Coffee",
-   "start": "2026-12-03T09:00:00-08:00",
-   "end": "2026-12-03T12:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": null,
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/pre-holiday-artist-in-action-linda-parisi-dark-shot-coffee/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:18123974",
-   "title": "Book a Librarian",
-   "start": "2026-12-03T10:00:00-08:00",
-   "end": "2026-12-03T11:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Senior Center Library",
-    "address": "1155 E 9th St, Reno, NV 89512",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/18123974"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:225507",
-   "title": "Tipsy Putt Events",
-   "start": "2026-12-03T10:00:00-08:00",
-   "end": "2026-12-03T23:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tipsy Putt Tahoe",
-    "address": "4101 Lake Tahoe Blvd. #101, South Lake Tahoe, California, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/tipsy-putt-events/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:15892060",
-   "title": "Baby Story Time",
-   "start": "2026-12-03T10:15:00-08:00",
-   "end": "2026-12-03T11:15:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Downtown Reno Library",
-    "address": "301 S Center St, Reno, NV 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/15892060"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17017941",
-   "title": "Bilingual Story Time",
-   "start": "2026-12-03T10:15:00-08:00",
-   "end": "2026-12-03T11:15:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sparks Library",
-    "address": "1125 12th St, Sparks, NV 89431",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17017941"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17489542",
-   "title": "Baby Story Time",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": "2026-12-03T11:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "North Valleys Library",
-    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17489542"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17270594",
-   "title": "Family Story Time",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": "2026-12-03T11:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Incline Village Library",
-    "address": "845 Alder Ave, Incline Village, NV 89451",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~45 min",
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17270594"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:10710657",
-   "title": "Toddler Time",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": "2026-12-03T11:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Spanish Springs Library",
-    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/10710657"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:15254100",
-   "title": "Toddler Time",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": "2026-12-03T11:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "South Valleys Library",
-    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/15254100"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17532331",
-   "title": "Toddler Time",
-   "start": "2026-12-03T10:30:00-08:00",
-   "end": "2026-12-03T11:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Northwest Reno Library",
-    "address": "2325 Robb Dr, Reno, NV 89523",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17532331"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:18123817",
-   "title": "Book a Librarian",
-   "start": "2026-12-03T11:00:00-08:00",
-   "end": "2026-12-03T12:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sparks Library",
-    "address": "1125 12th St, Sparks, NV 89431",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/18123817"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:14850396",
-   "title": "Toddler Time",
-   "start": "2026-12-03T11:00:00-08:00",
-   "end": "2026-12-03T12:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/14850396"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:54101320589493",
-   "title": "Annual MFA Midway Exhibition: Cody Breese Thomas, Julia Farner, & Gwen Olmos",
-   "start": "2026-12-03T12:00:00-08:00",
-   "end": "2026-12-03T16:00:00-08:00",
-   "allDay": false,
-   "ongoing": true,
-   "venue": {
-    "name": "Student Galleries South",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/annual-mfa-midway-exhibition-cody-breese-thomas-julia-farner-gwen-olmos-9944"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:53799519187570",
-   "title": "Without Mountains and Rivers Without End: Speculative Geographics on an Interior Northwest",
-   "start": "2026-12-03T12:00:00-08:00",
-   "end": "2026-12-03T16:00:00-08:00",
-   "allDay": false,
-   "ongoing": true,
-   "venue": {
-    "name": "Sheppard Contemporary Gallery",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/without-mountains-and-rivers-without-end-speculative-geographics-on-an-interior-northwest"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17050406",
-   "title": "Yarn Connection",
-   "start": "2026-12-03T14:00:00-08:00",
-   "end": "2026-12-03T16:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Spanish Springs Library",
-    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17050406"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17269600",
-   "title": "Crafternoon - Snowmen Fingerprint Craft",
-   "start": "2026-12-03T15:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Downtown Reno Library",
-    "address": "301 S Center St, Reno, NV 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17269600"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17745298",
-   "title": "Book A Librarian",
-   "start": "2026-12-03T15:30:00-08:00",
-   "end": "2026-12-03T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17745298"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:18076135",
-   "title": "STEAM Thursday: Winter Cabin Chalk Pastel",
-   "start": "2026-12-03T15:30:00-08:00",
-   "end": "2026-12-03T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sparks Library",
-    "address": "1125 12th St, Sparks, NV 89431",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/18076135"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17056217",
-   "title": "Tutoring and Homework Help",
-   "start": "2026-12-03T15:30:00-08:00",
-   "end": "2026-12-03T17:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17056217"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:54614300763380",
-   "title": "\"Basque Memory on Paper\" exhibit opening",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Jon Bilbao Basque Library",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/basque-memory-on-paper-exhibit-opening"
-    }
-   ],
-   "lovingReno": null
-  },
   {
    "id": "sparks:39-202612031600",
    "title": "39 North Pole Village",
@@ -729,828 +32,6 @@
     "title": "The Ultimate 2026-2027 Reno Winter Guide",
     "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
    }
-  },
-  {
-   "id": "library:17280989",
-   "title": "IV Quad: Light-Up Christmas Tree or Snowflake Holiday Cards",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Incline Village Library",
-    "address": "845 Alder Ave, Incline Village, NV 89451",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~45 min",
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17280989"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:15254858",
-   "title": "STEAM Thursday - Space Exploration",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "South Valleys Library",
-    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/15254858"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17535174",
-   "title": "Sparks Dungeons & Dragons",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sparks Library",
-    "address": "1125 12th St, Sparks, NV 89431",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17535174"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:9841353",
-   "title": "Thursday Craft Studio",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Spanish Springs Library",
-    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
-    "lat": null,
-    "lon": null
-   },
-   "area": "sparks",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/9841353"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17531977",
-   "title": "Try It Thursday",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Northwest Reno Library",
-    "address": "2325 Robb Dr, Reno, NV 89523",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17531977"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:98908",
-   "title": "Wine Tasting at The Idle Hour Wine Bar",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Idle Hour Wine Bar on the Lake",
-    "address": "3351 Lake Tahoe Blvd, South Lake Tahoe, CA, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/wine-tastings-at-the-idle-hour-wine-bar/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:245884",
-   "title": "Wine Tasting at the Idle Hour",
-   "start": "2026-12-03T16:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Idle Hour Wine Bar on the Lake",
-    "address": "3351 Lake Tahoe Blvd, South Lake Tahoe, CA, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/wine-tasting-at-the-idle-hour/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:54101233315779",
-   "title": "Annual MFA Midway Exhibition Reception: Cody Breese Thomas, Julia Farner & Gwen Olmos",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T19:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Student Galleries South",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/annual-mfa-midway-exhibition-cody-breese-thomas-julia-farner-gwen-olmos"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:16602281",
-   "title": "Ayuda tecnológica para hispanohablantes",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/16602281"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "downtown:10005734",
-   "title": "HOME for the Holiday’s: Greater Nevada Field",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "greater nevada field",
-    "address": "250 Evans Ave, Reno, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/home-for-the-holidays-greater-nevada-field/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:239432",
-   "title": "Live Music at the Edge Lounge at Edgewood",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T20:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Edge Lounge at Edgewood Tahoe",
-    "address": "180 Lake Parkway, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/live-music-at-the-edge-lounge-at-edgewood/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:239945",
-   "title": "Plates for Purpose Fundraiser with Semper Flies Foundation",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Cascade Kitchens",
-    "address": "1030 Tata Ln, South Lake Tahoe, CA, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/plates-for-purpose-fundraiser-at-cascade-kitchens/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:16648828",
-   "title": "Reserva un bibliotecario",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T18:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/16648828"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:249850",
-   "title": "Tahoe Film Fest at the UC Davis Tahoe Environmental Research Center",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T23:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "UC Davis Tahoe Environmental Research Center",
-    "address": "291 Country Club Dr, Incline Village, Nevada, 89451",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~45 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/tahoe-film-fest-at-the-uc-davis-tahoe-environmental-research-center/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "library:17419290",
-   "title": "Dark Alleys: A True Crime Book Club",
-   "start": "2026-12-03T17:30:00-08:00",
-   "end": "2026-12-03T18:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Sierra View Library",
-    "address": "4001 S Virginia St, Reno, NV 89502",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "library",
-     "url": "https://events.washoecountylibrary.us/event/17419290"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:101857",
-   "title": "Tahoe Art League Winter Show",
-   "start": "2026-12-03T17:30:00-08:00",
-   "end": "2026-12-03T19:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tahoe Art League",
-    "address": "3062 Lake Tahoe Blvd, South Lake Tahoe, CA, 96150",
-    "lat": 38.94172,
-    "lon": -119.97719
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/tahoe-art-league-winter-show/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:230378",
-   "title": "Magic Fusion at The Loft Theatre",
-   "start": "2026-12-03T19:00:00-08:00",
-   "end": "2026-12-03T20:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Loft Theatre & Lounge at the Heavenly Village",
-    "address": "1021 Heavenly Village Way, South Lake Tahoe, CA, 96150",
-    "lat": 38.95559,
-    "lon": -119.94234
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/magic-fusion-at-the-loft-theatre/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "tm:1AyZkfgGkdzTA9z",
-   "title": "The Greatest Christmas Show",
-   "start": "2026-12-03T19:00:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Eldorado Showroom at Eldorado Casino Reno",
-    "address": "345 N Virginia St, Reno, NV",
-    "lat": 39.52895,
-    "lon": -119.8143
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/the-greatest-christmas-show-reno-nevada-12-03-2026/event/39006535F8FC55F8"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:249913",
-   "title": "Trivia Night with DJ Trivia! At Tipsy Putt Tahoe",
-   "start": "2026-12-03T19:00:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tipsy Putt Tahoe",
-    "address": "4101 Lake Tahoe Blvd. #101, South Lake Tahoe, California, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/thirsty-thursday-trivia-at-tipsy-putt/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:249061",
-   "title": "Alex Ramon Magic Show at Harrah’s Lake Tahoe",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Harrah’s Lake Tahoe South Shore Room",
-    "address": "15 Hwy 50, Stateline, NV, 89449",
-    "lat": 38.95938,
-    "lon": -119.94155
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/master-of-illusion-alex-ramon-magic-show-at-harrahs-lake-tahoe/2026-12-03/"
-    },
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-03-2026/event/3900655AB9029E6C"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:53736056100258",
-   "title": "Jazz Ensemble I & II",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Nightingale Concert Hall",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 12.0,
-    "max": 12.0
-   },
-   "tier": "general",
-   "hints": [
-    "music"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/jazz-ensemble-i-ii-6912"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "tm:1Ad0Z_FGkBtkxr_",
-   "title": "Laugh Factory",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Laugh Factory at the Silver Legacy Casino",
-    "address": "407 N Virginia St, Reno, NV",
-    "lat": 39.53069,
-    "lon": -119.81531
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/laugh-factory-reno-nevada-12-03-2026/event/3900648EA91A2799"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:245653",
-   "title": "Live Music at Tessie’s Cocktails & Chords inside Caesars Republic",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": "2026-12-04T02:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tessie’s Cocktails & Chords inside Caesars Republic",
-    "address": "18 US-50, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/live-music-at-tessies-cocktails-chords-inside-caesars-republic/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "unr:52887118296821",
-   "title": "Performing Arts Series Presents: Kala'e + Kalena",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "University Foundation Arts (UFA)",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "min": 40.0,
-    "max": 40.0
-   },
-   "tier": "general",
-   "hints": [
-    "music"
-   ],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/performing-arts-series-presents-kalae-kalena"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "tm:17AYv0G651B0Bey",
-   "title": "Pink Martini",
-   "start": "2026-12-03T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Grand Sierra Resort and Casino",
-    "address": "2500 East Second Street, Reno, NV",
-    "lat": 39.52331,
-    "lon": -119.78102
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music"
-   ],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/pink-martini-reno-nevada-12-03-2026/event/170064B2BA93A0B9"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:236065",
-   "title": "Live Music at McP's Taphouse Tahoe",
-   "start": "2026-12-03T20:00:00-08:00",
-   "end": "2026-12-03T23:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "McP’s Taphouse Grill",
-    "address": "4125 Lake Tahoe Blvd., South Lake Tahoe, CA, 96150",
-    "lat": 38.95887,
-    "lon": -119.94228
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/live-music-at-mcps-tap-house-tahoe/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:247619",
-   "title": "Live Music at Rush Lounge in the Golden Nugget Lake Tahoe",
-   "start": "2026-12-03T21:00:00-08:00",
-   "end": "2026-12-04T01:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Golden Nugget Lake Tahoe",
-    "address": "50 Hwy 50, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/live-music-golden-nugget-lake-tahoe/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:243279",
-   "title": "Sailing Club Yacht Rock Night at Tessie’s Cocktails & Chords",
-   "start": "2026-12-03T21:00:00-08:00",
-   "end": "2026-12-04T01:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tessie’s Cocktails & Chords inside Caesars Republic",
-    "address": "18 US-50, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/sailing-club-yacht-rock-night-at-tessies-cocktails-chords/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:229721",
-   "title": "Karaoke at Rojo’s Tavern",
-   "start": "2026-12-03T22:00:00-08:00",
-   "end": "2026-12-04T02:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Rojo’s Tavern",
-    "address": "3091 Harrison Ave, South Lake Tahoe, CA, 96150",
-    "lat": 38.94047,
-    "lon": -119.97736
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/karaoke-at-rojos-tavern/2026-12-03/"
-    }
-   ],
-   "lovingReno": null
   },
   {
    "id": "southtahoe:249978",
@@ -7190,6 +5671,32 @@
    "lovingReno": null
   },
   {
+   "id": "southtahoe:222438",
+   "title": "Ornament Workshop at South Lake Brewing Co",
+   "start": "2026-12-08T18:00:00-08:00",
+   "end": "2026-12-08T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Lake Brewing Co",
+    "address": "1920 Lake Tahoe Blvd., South Lake Tahoe, CA, 96150",
+    "lat": 38.9118,
+    "lon": -120.00736
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/ornament-workshop-at-south-lake-brewing-co/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:230383",
    "title": "Magic Fusion at The Loft Theatre",
    "start": "2026-12-08T19:00:00-08:00",
@@ -8781,6 +7288,62 @@
    "lovingReno": null
   },
   {
+   "id": "unr:54594706873746",
+   "title": "Study Break",
+   "start": "2026-12-10T07:30:00-08:00",
+   "end": "2026-12-10T10:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Joe Crowley Student Union (JCSU)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/study-break"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "unr:54614391882025",
+   "title": "Basque Memory on Paper",
+   "start": "2026-12-10T09:00:00-08:00",
+   "end": "2026-12-10T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": true,
+   "venue": {
+    "name": "Jon Bilbao Basque Library",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/basque-memory-on-paper"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:225511",
    "title": "Tipsy Putt Events",
    "start": "2026-12-10T10:00:00-08:00",
@@ -9350,6 +7913,35 @@
    "lovingReno": null
   },
   {
+   "id": "southtahoe:245660",
+   "title": "Live Music at Tessie’s Cocktails & Chords inside Caesars Republic",
+   "start": "2026-12-10T19:30:00-08:00",
+   "end": "2026-12-11T02:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Tessie’s Cocktails & Chords inside Caesars Republic",
+    "address": "18 US-50, Stateline, Nevada, 89449",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music",
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/live-music-at-tessies-cocktails-chords-inside-caesars-republic/2026-12-10/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:236069",
    "title": "Live Music at McP's Taphouse Tahoe",
    "start": "2026-12-10T20:00:00-08:00",
@@ -9373,6 +7965,669 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/live-music-at-mcps-tap-house-tahoe/2026-12-10/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:247622",
+   "title": "Live Music at Rush Lounge in the Golden Nugget Lake Tahoe",
+   "start": "2026-12-10T21:00:00-08:00",
+   "end": "2026-12-11T01:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Golden Nugget Lake Tahoe",
+    "address": "50 Hwy 50, Stateline, Nevada, 89449",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music",
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/live-music-golden-nugget-lake-tahoe/2026-12-10/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:229724",
+   "title": "Karaoke at Rojo’s Tavern",
+   "start": "2026-12-10T22:00:00-08:00",
+   "end": "2026-12-11T02:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Rojo’s Tavern",
+    "address": "3091 Harrison Ave, South Lake Tahoe, CA, 96150",
+    "lat": 38.94047,
+    "lon": -119.97736
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/karaoke-at-rojos-tavern/2026-12-10/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:249985",
+   "title": "Heavenly Holidays Family Festival",
+   "start": "2026-12-11T00:00:00-08:00",
+   "end": "2026-12-11T23:59:59-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Heavenly Village",
+    "address": "1001 Heavenly Village Way, South Lake Tahoe, CA, 96150",
+    "lat": 38.95553,
+    "lon": -119.94316
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "holland:10005663",
+   "title": "Grab ‘N’ Gift Pop-Up Shop",
+   "start": "2026-12-11T11:00:00-08:00",
+   "end": "2026-12-11T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Holland Project",
+    "address": "140 Vesta St, Reno, NV, 89502",
+    "lat": 39.50964,
+    "lon": -119.80367
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "all-ages",
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "holland",
+     "url": "https://hollandreno.org/events/grab-n-gift-pop-up/2026-12-11/"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
+   "id": "southtahoe:145310",
+   "title": "Festival of Winter Lights & Holiday in History",
+   "start": "2026-12-11T16:00:00-08:00",
+   "end": "2026-12-11T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lake Tahoe Historical Society Museum",
+    "address": "3058 Lake Tahoe Blvd., South Lake Tahoe, CA, 96150",
+    "lat": 38.94169,
+    "lon": -119.97719
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/festival-of-winter-lights/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:114009",
+   "title": "The Lake Tahoe Historical Society Holiday in History & Museum Open House",
+   "start": "2026-12-11T16:00:00-08:00",
+   "end": "2026-12-11T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lake Tahoe Historical Society Museum",
+    "address": "3058 Lake Tahoe Blvd., South Lake Tahoe, CA, 96150",
+    "lat": 38.94169,
+    "lon": -119.97719
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/the-lake-tahoe-historical-society-holiday-in-history-museum-open-house/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "downtown:10005739",
+   "title": "HOME for the Holiday’s: Greater Nevada Field",
+   "start": "2026-12-11T17:00:00-08:00",
+   "end": "2026-12-11T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "greater nevada field",
+    "address": "250 Evans Ave, Reno, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/home-for-the-holidays-greater-nevada-field/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:17AYv0G6CNaIvRy",
+   "title": "TRIVIUM: CROWN IN THE GRAVE WORLD TOUR",
+   "start": "2026-12-11T18:35:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Grand Sierra Resort and Casino",
+    "address": "2500 East Second Street, Reno, NV",
+    "lat": 39.52331,
+    "lon": -119.78102
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-reno-nevada-12-11-2026/event/170064E8C9A01BF9"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:230386",
+   "title": "Magic Fusion at The Loft Theatre",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": "2026-12-11T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Loft Theatre & Lounge at the Heavenly Village",
+    "address": "1021 Heavenly Village Way, South Lake Tahoe, CA, 96150",
+    "lat": 38.95559,
+    "lon": -119.94234
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/magic-fusion-at-the-loft-theatre/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "holland:97299",
+   "title": "Serendipity: The Last Orbit",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": "2026-12-11T22:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Holland Project",
+    "address": "140 Vesta St, Reno, NV, 89502",
+    "lat": 39.50964,
+    "lon": -119.80367
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 5.0,
+    "max": 10.0
+   },
+   "tier": "general",
+   "hints": [
+    "all-ages",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "holland",
+     "url": "https://hollandreno.org/events/serendipity-the-last-orbit/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:rZ7HnEZ1Afa0r7",
+   "title": "Suicide Silence: REMINDERS OF HELL TOUR",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Cargo Concert Hall",
+    "address": "255 North Virginia Street, Reno, NV",
+    "lat": 39.5281,
+    "lon": -119.81377
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "music",
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketweb.com/event/suicide-silence-reminders-of-hell-cargo-concert-hall-tickets/14264784"
+    },
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/suicide-silence-reminders-of-hell-tour-cargo-concert-hall/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:238478",
+   "title": "Tahoe Knight Monsters Hockey Games at the Tahoe Blue Event Center",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": "2026-12-11T21:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Tahoe Blue Event Center",
+    "address": "75 Hwy 50, Stateline, Nevada, 89449",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/tahoe-knight-monsters-hockey/2026-12-11/"
+    },
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/tahoe-knight-monsters-vs-toledo-walleye-stateline-nevada-12-11-2026/event/17006514C002F6F2"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:Z7r9jZ1A7-afI",
+   "title": "Talib Kweli",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Club Underground",
+    "address": "555 E 4th St, Reno, NV",
+    "lat": 39.5534,
+    "lon": -119.8014
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-afI"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:1AyZkfgGkdy24_s",
+   "title": "The Greatest Christmas Show",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Eldorado Showroom at Eldorado Casino Reno",
+    "address": "345 N Virginia St, Reno, NV",
+    "lat": 39.52895,
+    "lon": -119.8143
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/the-greatest-christmas-show-reno-nevada-12-11-2026/event/39006535F93D5671"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "carson:10006418",
+   "title": "Wild Horse Children’s Theater Presents Disney’s Newsies, Jr.",
+   "start": "2026-12-11T19:00:00-08:00",
+   "end": "2026-12-11T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Brewery Arts Center Performance Hall",
+    "address": "511 W King STreet, Carson City, 89703",
+    "lat": 39.16388,
+    "lon": -119.77042
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": null,
+   "tier": "little",
+   "hints": [],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/wild-horse-childrens-theater-presents-disneys-newsies-jr/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:249067",
+   "title": "Alex Ramon Magic Show at Harrah’s Lake Tahoe",
+   "start": "2026-12-11T19:30:00-08:00",
+   "end": "2026-12-11T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Harrah’s Lake Tahoe South Shore Room",
+    "address": "15 Hwy 50, Stateline, NV, 89449",
+    "lat": 38.95938,
+    "lon": -119.94155
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/master-of-illusion-alex-ramon-magic-show-at-harrahs-lake-tahoe/2026-12-11/"
+    },
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-11-2026/event/3900655AB9119EEE"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:1Ad0Z_FGkBtC3rs",
+   "title": "Laugh Factory",
+   "start": "2026-12-11T19:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Laugh Factory at the Silver Legacy Casino",
+    "address": "407 N Virginia St, Reno, NV",
+    "lat": 39.53069,
+    "lon": -119.81531
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/laugh-factory-reno-nevada-12-11-2026/event/3900648EA93927B1"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:17C8v0G6GnN4ou0",
+   "title": "Jamey Johnson - Traveling Truebadour Tour",
+   "start": "2026-12-11T20:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Silver Legacy Casino Reno",
+    "address": "407 N. Virginia St, Reno, NV",
+    "lat": 39.53069,
+    "lon": -119.81531
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/jamey-johnson-traveling-truebadour-tour-reno-nevada-12-11-2026/event/390064CAA3551364"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:226497",
+   "title": "Live Music at McP's Taphouse Tahoe",
+   "start": "2026-12-11T20:00:00-08:00",
+   "end": "2026-12-11T23:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "McP’s Taphouse Grill",
+    "address": "4125 Lake Tahoe Blvd., South Lake Tahoe, CA, 96150",
+    "lat": 38.95887,
+    "lon": -119.94228
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/live-music-at-mcps-tap-house-tahoe/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:rZ7HnEZ1Af1pG0",
+   "title": "THE GROUCH and ELIGH, Brother Ali, Lyrics Born, Amp Live",
+   "start": "2026-12-11T20:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Alpine",
+    "address": "324 E 4th St, Reno, NV",
+    "lat": 39.53091,
+    "lon": -119.80904
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 48.25,
+    "max": 48.25
+   },
+   "tier": "general",
+   "hints": [
+    "music"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketweb.com/event/the-grouch-and-eligh-brother-the-alpine-tickets/14296324"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "southtahoe:245384",
+   "title": "Arty the Party at Harrah’s Lake Tahoe",
+   "start": "2026-12-11T21:00:00-08:00",
+   "end": "2026-12-11T23:59:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Harrah’s Center Stage",
+    "address": "15 Hwy 50, Stateline, NV, 89449",
+    "lat": 38.95938,
+    "lon": -119.94155
+   },
+   "area": "tahoe",
+   "drive": "~70 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/arty-the-party-at-harrahs-lake-tahoe/2026-12-11/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:1AyZkfUGkd9R0Qj",
+   "title": "Lakeside Laughs Comedy Club",
+   "start": "2026-12-11T21:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Cabaret at Caesars Republic Lake Tahoe",
+    "address": "18 Hwy 50, Lake Tahoe, NV",
+    "lat": 38.96031,
+    "lon": -119.9427
+   },
+   "area": "other",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/lakeside-laughs-comedy-club-lake-tahoe-nevada-12-11-2026/event/39006536D7BE469C"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "tm:1Ad0Z_FGkBt2xrV",
+   "title": "Laugh Factory",
+   "start": "2026-12-11T21:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Laugh Factory at the Silver Legacy Casino",
+    "address": "407 N Virginia St, Reno, NV",
+    "lat": 39.53069,
+    "lon": -119.81531
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/laugh-factory-reno-nevada-12-11-2026/event/3900648EA93E27B4"
     }
    ],
    "lovingReno": null

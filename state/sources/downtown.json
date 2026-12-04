@@ -1,71 +1,6 @@
 {
- "at": "2026-12-04T06:30:31Z",
+ "at": "2026-12-04T09:30:32Z",
  "events": [
-  {
-   "id": "downtown:129554",
-   "title": "Pre-Holiday Artist in Action, Linda Parisi: Dark Shot Coffee",
-   "start": "2026-12-03T09:00:00-08:00",
-   "end": "2026-12-03T12:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": null,
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/pre-holiday-artist-in-action-linda-parisi-dark-shot-coffee/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "art"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "listing"
-  },
-  {
-   "id": "downtown:10005734",
-   "title": "HOME for the Holiday’s: Greater Nevada Field",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "greater nevada field",
-    "address": "250 Evans Ave, Reno, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/home-for-the-holidays-greater-nevada-field/2026-12-03/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "aces events"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "listing"
-  },
   {
    "id": "downtown:10005735",
    "title": "HOME for the Holiday’s: Greater Nevada Field",
@@ -268,6 +203,123 @@
    "_tags": [
     "aces events"
    ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "listing"
+  },
+  {
+   "id": "downtown:10005739",
+   "title": "HOME for the Holiday’s: Greater Nevada Field",
+   "start": "2026-12-11T17:00:00-08:00",
+   "end": "2026-12-11T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "greater nevada field",
+    "address": "250 Evans Ave, Reno, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/home-for-the-holidays-greater-nevada-field/2026-12-11/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "aces events"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "listing"
+  },
+  {
+   "id": "downtown:123957",
+   "title": "Suicide Silence: REMINDERS OF HELL TOUR: Cargo Concert Hall",
+   "start": "2026-12-11T18:00:00-08:00",
+   "end": "2026-12-11T23:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Cargo Concert Hall",
+    "address": "255 N Virginia St, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 35.0,
+    "max": 35.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/suicide-silence-reminders-of-hell-tour-cargo-concert-hall/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "21+ Concert concert CONCERT",
+   "_tags": [
+    "cargo",
+    "cargo concert hall",
+    "cargo reno",
+    "concert",
+    "concert hall",
+    "dance",
+    "dance music",
+    "entertainment",
+    "event",
+    "events",
+    "nightlife",
+    "things to do"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "listing"
+  },
+  {
+   "id": "downtown:124045",
+   "title": "Suicide Silence: Cargo Concert Hall",
+   "start": "2026-12-11T18:00:00-08:00",
+   "end": "2026-12-11T23:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Cargo Concert Hall",
+    "address": "255 N Virginia St, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/suicide-silence-cargo-concert-hall/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "Concert CONCERT",
+   "_tags": [],
    "_family": false,
    "_adult": false,
    "_allAges": false,
