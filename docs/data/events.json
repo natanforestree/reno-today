@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:30:33Z",
+ "generatedAt": "2026-12-05T00:30:32Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -5982,6 +5982,34 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-09/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "unr:54684516686136",
+   "title": "You Rock! Finals Break Lounge",
+   "start": "2026-12-09T08:00:00-08:00",
+   "end": "2026-12-09T19:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Mathewson-IGT Knowledge Center (MIKC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/you-rock-finals-break-lounge"
     }
    ],
    "lovingReno": null
