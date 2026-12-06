@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T15:30:30Z",
+ "generatedAt": "2026-12-06T18:30:31Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -8075,6 +8075,69 @@
    "lovingReno": null
   },
   {
+   "id": "library:10710991",
+   "title": "Family Games Day",
+   "start": "2026-12-13T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710991"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18130495",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-13T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130495"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249987",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-13T00:00:00-08:00",
@@ -8098,6 +8161,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-13/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18000170",
+   "title": "Land of Candy",
+   "start": "2026-12-13T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000170"
     }
    ],
    "lovingReno": null
@@ -8230,6 +8323,67 @@
    "lovingReno": null
   },
   {
+   "id": "library:18061037",
+   "title": "Retro Radio Dolls: A Retro Radio Dolls Christmas Celebration",
+   "start": "2026-12-13T11:00:00-08:00",
+   "end": "2026-12-13T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18061037"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:14216303",
+   "title": "Sunday Funday",
+   "start": "2026-12-13T11:00:00-08:00",
+   "end": "2026-12-13T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14216303"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "carson:73161",
    "title": "3rd Annual Tamale Festival",
    "start": "2026-12-13T12:00:00-08:00",
@@ -8285,6 +8439,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:16303942",
+   "title": "Master Gardener Help Desk",
+   "start": "2026-12-13T13:00:00-08:00",
+   "end": "2026-12-13T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16303942"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "tm:1AyZkfgGkdyfAQu",
    "title": "The Greatest Christmas Show",
    "start": "2026-12-13T13:00:00-08:00",
@@ -8308,6 +8492,66 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/the-greatest-christmas-show-reno-nevada-12-13-2026/event/39006535F950568D"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:16303930",
+   "title": "Gardening Talks by Washoe County Master Gardeners",
+   "start": "2026-12-13T13:30:00-08:00",
+   "end": "2026-12-13T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16303930"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:10710851",
+   "title": "Paws 2 Read",
+   "start": "2026-12-13T13:30:00-08:00",
+   "end": "2026-12-13T14:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710851"
     }
    ],
    "lovingReno": null
@@ -8397,6 +8641,36 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/tahoe-knight-monsters-vs-toledo-walleye-stateline-nevada-12-13-2026/event/17006514C008F709"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:16651098",
+   "title": "Yarn Crew Knitting & Crochet",
+   "start": "2026-12-13T15:00:00-08:00",
+   "end": "2026-12-13T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16651098"
     }
    ],
    "lovingReno": null
