@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T15:30:33Z",
+ "at": "2026-12-07T18:30:37Z",
  "events": [
   {
    "id": "wcparks:718-1796497200000",
@@ -49,7 +49,9 @@
    },
    "area": "sparks",
    "drive": null,
-   "price": null,
+   "price": {
+    "free": true
+   },
    "tier": "general",
    "hints": [],
    "links": [
