@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T21:30:31Z",
+ "generatedAt": "2026-12-08T00:30:32Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -2014,34 +2014,6 @@
    "lovingReno": null
   },
   {
-   "id": "discovery:43771",
-   "title": "Winter Plushies",
-   "start": "2026-12-09T10:30:00-08:00",
-   "end": "2026-12-09T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Discovery",
-    "address": "490 S. Center Street, Reno, NV, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "little",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "discovery",
-     "url": "https://nvdm.org/event/winter-plushies/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "library:14850312",
    "title": "Baby Story Time",
    "start": "2026-12-09T11:00:00-08:00",
@@ -2613,6 +2585,34 @@
     {
      "source": "wcparks",
      "url": "https://tockify.com/wcparks/detail/706/1796862600000"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "discovery:43771",
+   "title": "Winter Plushies",
+   "start": "2026-12-09T16:30:00-08:00",
+   "end": "2026-12-09T19:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/winter-plushies/"
     }
    ],
    "lovingReno": null
@@ -5576,6 +5576,34 @@
    "lovingReno": null
   },
   {
+   "id": "discovery:43802",
+   "title": "Winter Plushies",
+   "start": "2026-12-12T10:30:00-08:00",
+   "end": "2026-12-12T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/winter-plushies-2026-12-12/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "holland:10005664",
    "title": "Grab ‘N’ Gift Pop-Up Shop",
    "start": "2026-12-12T11:00:00-08:00",
@@ -7210,6 +7238,34 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tipsy-putt-events/2026-12-13/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "discovery:43805",
+   "title": "Winter Plushies",
+   "start": "2026-12-13T10:30:00-08:00",
+   "end": "2026-12-13T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/winter-plushies-2026-12-12/2026-12-13/"
     }
    ],
    "lovingReno": null

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T21:30:31Z",
+ "at": "2026-12-08T00:30:32Z",
  "events": [
   {
    "id": "discovery:43381",
@@ -39,8 +39,8 @@
   {
    "id": "discovery:43771",
    "title": "Winter Plushies",
-   "start": "2026-12-09T10:30:00-08:00",
-   "end": "2026-12-09T16:30:00-08:00",
+   "start": "2026-12-09T16:30:00-08:00",
+   "end": "2026-12-09T19:30:00-08:00",
    "allDay": false,
    "ongoing": false,
    "venue": {
@@ -138,6 +138,78 @@
    "_tags": [
     "hands-on activity",
     "special event"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43802",
+   "title": "Winter Plushies",
+   "start": "2026-12-12T10:30:00-08:00",
+   "end": "2026-12-12T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/winter-plushies-2026-12-12/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "hands-on activity",
+    "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43805",
+   "title": "Winter Plushies",
+   "start": "2026-12-13T10:30:00-08:00",
+   "end": "2026-12-13T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/winter-plushies-2026-12-12/2026-12-13/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "hands-on activity",
+    "maker project"
    ],
    "_family": true,
    "_adult": false,
