@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T00:30:32Z",
+ "at": "2026-12-08T03:30:32Z",
  "events": [
   {
    "id": "southtahoe:249981",
@@ -1829,6 +1829,44 @@
     "attractions",
     "free events",
     "kids & families"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "southtahoe:145484",
+   "title": "Merry & Mulled Holiday Wine Market at the Coachman Hotel",
+   "start": "2026-12-12T13:00:00-08:00",
+   "end": "2026-12-12T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Coachman Hotel",
+    "address": "4100 Pine Blvd., South Lake Tahoe, CA, 96150",
+    "lat": 38.95942,
+    "lon": -119.94666
+   },
+   "area": "tahoe",
+   "drive": "~75 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/holiday-bazaar-at-the-coachman-hotel/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "Family 21+ live music",
+   "_tags": [
+    "attractions",
+    "food & drink",
+    "kids & families",
+    "local events"
    ],
    "_family": true,
    "_adult": false,
