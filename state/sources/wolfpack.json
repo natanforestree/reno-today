@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T21:30:32Z",
+ "at": "2026-12-09T00:30:31Z",
  "events": [
   {
    "id": "wolfpack:vcal_14215-nevadawolfpack.com",
@@ -2438,6 +2438,41 @@
     {
      "source": "wolfpack",
      "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14161&sport_id=1"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "sports"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "wolfpack:vcal_14623-nevadawolfpack.com",
+   "title": "Nevada Softball vs GCU",
+   "start": "2027-04-30T00:00:00-07:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": false,
+   "venue": {
+    "name": "Christina M. Hixson Softball Park",
+    "address": "Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "wolfpack",
+     "url": "https://nevadawolfpack.com/calendar.aspx?game_id=14623&sport_id=8"
     }
    ],
    "lovingReno": null,
