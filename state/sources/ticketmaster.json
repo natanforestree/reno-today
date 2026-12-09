@@ -1,80 +1,6 @@
 {
- "at": "2026-12-09T06:30:36Z",
+ "at": "2026-12-09T09:30:31Z",
  "events": [
-  {
-   "id": "tm:1A9Zk4FGkd_qg8X",
-   "title": "Holiday Bowl",
-   "start": "2026-12-08T18:00:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "National Bowling Stadium",
-    "address": "300 University Way, Reno, NV",
-    "lat": 39.52994,
-    "lon": -119.81321
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/holiday-bowl-reno-nevada-12-08-2026/event/17006548D977543E"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "family",
-    "miscellaneous",
-    "other"
-   ],
-   "_family": true,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "ticketing"
-  },
-  {
-   "id": "tm:1AyZkfgGkdy14_u",
-   "title": "The Greatest Christmas Show",
-   "start": "2026-12-08T19:00:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Eldorado Showroom at Eldorado Casino Reno",
-    "address": "345 N Virginia St, Reno, NV",
-    "lat": 39.52895,
-    "lon": -119.8143
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/the-greatest-christmas-show-reno-nevada-12-08-2026/event/39006535F929564D"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "arts & theatre",
-    "miscellaneous",
-    "theatre"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "ticketing"
-  },
   {
    "id": "tm:1AyZkfgGkdy5P_p",
    "title": "The Greatest Christmas Show",
@@ -1347,6 +1273,80 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-15-2026/event/3900655AB9169F18"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "arts & theatre",
+    "magic",
+    "magic & illusion"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "ticketing"
+  },
+  {
+   "id": "tm:1AyZkfgGkdy_4QU",
+   "title": "The Greatest Christmas Show",
+   "start": "2026-12-16T19:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Eldorado Showroom at Eldorado Casino Reno",
+    "address": "345 N Virginia St, Reno, NV",
+    "lat": 39.52895,
+    "lon": -119.8143
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/the-greatest-christmas-show-reno-nevada-12-16-2026/event/39006535F96556B6"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "arts & theatre",
+    "miscellaneous",
+    "theatre"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "ticketing"
+  },
+  {
+   "id": "tm:1Ad0Z_4GknykyW1",
+   "title": "Alex Ramon Magic",
+   "start": "2026-12-16T19:30:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Shore Room at Harrah's Lake Tahoe",
+    "address": "15 Hwy 50, Lake Tahoe, NV",
+    "lat": 38.96241,
+    "lon": -119.9399
+   },
+   "area": "other",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/alex-ramon-magic-lake-tahoe-nevada-12-16-2026/event/3900655AB91B9F4A"
     }
    ],
    "lovingReno": null,
