@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:30:35Z",
+ "generatedAt": "2026-12-10T21:30:33Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -1470,7 +1470,8 @@
    "area": "reno",
    "drive": null,
    "price": {
-    "free": true
+    "min": 44.03,
+    "max": 44.03
    },
    "tier": "general",
    "hints": [
