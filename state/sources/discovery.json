@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T06:30:36Z",
+ "at": "2026-12-12T09:30:32Z",
  "events": [
   {
    "id": "discovery:43802",
@@ -130,6 +130,42 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/open-build-winter-ornaments/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "hands-on activity",
+    "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43247",
+   "title": "Open Build: Winter Ornaments",
+   "start": "2026-12-19T10:30:00-08:00",
+   "end": "2026-12-19T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/open-build-winter-ornaments-2026-12-19/"
     }
    ],
    "lovingReno": null,

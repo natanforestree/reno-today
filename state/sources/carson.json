@@ -1,50 +1,6 @@
 {
- "at": "2026-12-12T06:30:36Z",
+ "at": "2026-12-12T09:30:32Z",
  "events": [
-  {
-   "id": "carson:10006418",
-   "title": "Wild Horse Children’s Theater Presents Disney’s Newsies, Jr.",
-   "start": "2026-12-11T19:00:00-08:00",
-   "end": "2026-12-11T20:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Brewery Arts Center Performance Hall",
-    "address": "511 W King STreet, Carson City, 89703",
-    "lat": 39.16388,
-    "lon": -119.77042
-   },
-   "area": "carson",
-   "drive": "~35 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "carson",
-     "url": "https://visitcarsoncity.com/events/wild-horse-childrens-theater-presents-disneys-newsies-jr/2026-12-11/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "Children’s children kids family",
-   "_tags": [
-    "entertainment",
-    "family",
-    "family friendly shows carson city nv",
-    "newsies",
-    "newsies disney jr",
-    "newsies wild horse theater",
-    "newsies wild horse theater carson city nv",
-    "shows in carson city nv",
-    "wild horse theater carson city",
-    "wild horse theater nevada"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "carson:10006435",
    "title": "Santa Train | NV State Railroad Museum",
@@ -663,6 +619,104 @@
     "unsilent night",
     "visit carson city",
     "what to do in carson city"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "carson:10006437",
+   "title": "Santa Train | NV State Railroad Museum",
+   "start": "2026-12-19T10:00:00-08:00",
+   "end": "2026-12-19T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nevada State Railroad Museum, Carson City",
+    "address": "2180 S Carson St, Carson City, NV, 89701",
+    "lat": 39.14847,
+    "lon": -119.76834
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/santa-train-2/2026-12-19/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "families children Children",
+   "_tags": [
+    "annual event",
+    "family",
+    "holiday",
+    "nevada state railroad museum",
+    "nevada state railroad museum santa train",
+    "santa train",
+    "santa train carson city",
+    "santa train northern nevada"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "carson:81201",
+   "title": "Sun & Dust Market | Home for the Holidays",
+   "start": "2026-12-19T14:00:00-08:00",
+   "end": "2026-12-19T19:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Carson City Community Center",
+    "address": "851 East William Street, Carson City, NV, 89701",
+    "lat": 39.17037,
+    "lon": -119.76075
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/sun-dust-market-home-for-the-holidays/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "artisan fair",
+    "artisan fair carson city nv",
+    "artisan fair northern nevada",
+    "craft fair carson city nv",
+    "craft fair northern nevada",
+    "holiday",
+    "holiday market",
+    "holiday market carson city nv",
+    "home for the holidays market",
+    "local holiday shopping",
+    "night market",
+    "night market carson city nv",
+    "shop local carson city nv",
+    "small business carson city nv",
+    "sun & dust market",
+    "sun & dust market carson city nv",
+    "sun & dust market home for the holidays",
+    "vendor market",
+    "vendor market carson city nv"
    ],
    "_family": false,
    "_adult": false,
