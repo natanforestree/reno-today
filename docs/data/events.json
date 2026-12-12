@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:30:31Z",
+ "generatedAt": "2026-12-12T21:30:33Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -8499,6 +8499,102 @@
    "lovingReno": null
   },
   {
+   "id": "library:15762793",
+   "title": "Game Day Saturday!",
+   "start": "2026-12-19T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15762793"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17419121",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-19T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17419121"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
+   "id": "library:18130501",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-19T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130501"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249993",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-19T00:00:00-08:00",
@@ -8556,6 +8652,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18000176",
+   "title": "Land of Candy",
+   "start": "2026-12-19T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000176"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:112213",
    "title": "Breakfast with Santa at Kahle Community Center",
    "start": "2026-12-19T08:00:00-08:00",
@@ -8607,6 +8733,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/breakfast-with-santa/2026-12-19/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:16568067",
+   "title": "English Conversation Group/Grupo de conversación en inglés",
+   "start": "2026-12-19T09:30:00-08:00",
+   "end": "2026-12-19T10:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16568067"
     }
    ],
    "lovingReno": null
@@ -8699,6 +8855,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:16413307",
+   "title": "Family Story Time",
+   "start": "2026-12-19T10:30:00-08:00",
+   "end": "2026-12-19T11:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16413307"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "discovery:43247",
    "title": "Open Build: Winter Ornaments",
    "start": "2026-12-19T10:30:00-08:00",
@@ -8759,6 +8945,67 @@
     "title": "The Ultimate 2026-2027 Reno Winter Guide",
     "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
    }
+  },
+  {
+   "id": "library:17763386",
+   "title": "In-Tune Tales with Scot Marshall: \"How the Grinch Stole Christmas\" & Other Holiday Favorites",
+   "start": "2026-12-19T11:00:00-08:00",
+   "end": "2026-12-19T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime",
+    "music"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17763386"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:14216360",
+   "title": "SaturYay!",
+   "start": "2026-12-19T11:00:00-08:00",
+   "end": "2026-12-19T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14216360"
+    }
+   ],
+   "lovingReno": null
   },
   {
    "id": "southtahoe:28604",
@@ -8847,6 +9094,96 @@
    "lovingReno": null
   },
   {
+   "id": "library:16631149",
+   "title": "Teen Scene: Gingerbread Houses",
+   "start": "2026-12-19T13:30:00-08:00",
+   "end": "2026-12-19T14:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16631149"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:15396571",
+   "title": "Lego Club: Build a Sled",
+   "start": "2026-12-19T14:00:00-08:00",
+   "end": "2026-12-19T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15396571"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:15438471",
+   "title": "Pardon the Pawn",
+   "start": "2026-12-19T14:00:00-08:00",
+   "end": "2026-12-19T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15438471"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "reno:177-202612191400",
    "title": "Ranger Walks",
    "start": "2026-12-19T14:00:00-08:00",
@@ -8900,6 +9237,36 @@
     {
      "source": "carson",
      "url": "https://visitcarsoncity.com/events/sun-dust-market-home-for-the-holidays/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17546376",
+   "title": "Tabletop Tales - A Solo Role-Playing Journal Game Club",
+   "start": "2026-12-19T14:00:00-08:00",
+   "end": "2026-12-19T15:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17546376"
     }
    ],
    "lovingReno": null
