@@ -1,42 +1,6 @@
 {
- "at": "2026-12-13T06:30:31Z",
+ "at": "2026-12-13T09:30:31Z",
  "events": [
-  {
-   "id": "discovery:43802",
-   "title": "Winter Plushies",
-   "start": "2026-12-12T10:30:00-08:00",
-   "end": "2026-12-12T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Discovery",
-    "address": "490 S. Center Street, Reno, NV, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "discovery",
-     "url": "https://nvdm.org/event/winter-plushies-2026-12-12/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "hands-on activity",
-    "maker project"
-   ],
-   "_family": true,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "discovery:43805",
    "title": "Winter Plushies",
@@ -166,6 +130,42 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/open-build-winter-ornaments-2026-12-19/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "hands-on activity",
+    "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43248",
+   "title": "Open Build: Winter Ornaments",
+   "start": "2026-12-20T10:30:00-08:00",
+   "end": "2026-12-20T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/open-build-winter-ornaments-2026-12-20/"
     }
    ],
    "lovingReno": null,
