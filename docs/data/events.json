@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:30:31Z",
+ "generatedAt": "2026-12-13T12:30:36Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -7960,6 +7960,69 @@
    "lovingReno": null
   },
   {
+   "id": "library:10710992",
+   "title": "Family Games Day",
+   "start": "2026-12-20T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710992"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18130502",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-20T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130502"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249994",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-20T00:00:00-08:00",
@@ -7983,6 +8046,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-20/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18000177",
+   "title": "Land of Candy",
+   "start": "2026-12-20T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000177"
     }
    ],
    "lovingReno": null
@@ -8138,6 +8231,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:14216304",
+   "title": "Sunday Funday",
+   "start": "2026-12-20T11:00:00-08:00",
+   "end": "2026-12-20T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14216304"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "tm:1AyZkfgGkdy-gjb",
    "title": "The Greatest Christmas Show",
    "start": "2026-12-20T13:00:00-08:00",
@@ -8190,6 +8313,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tea-with-an-edge-at-edge-restaurant-lounge/2026-12-20/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:11811795",
+   "title": "Mystery Book Club - Reckless Girls by Rachel Hawkins",
+   "start": "2026-12-20T14:00:00-08:00",
+   "end": "2026-12-20T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/11811795"
     }
    ],
    "lovingReno": null
