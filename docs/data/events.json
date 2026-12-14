@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T12:30:32Z",
+ "generatedAt": "2026-12-14T15:30:35Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -7667,6 +7667,39 @@
    "lovingReno": null
   },
   {
+   "id": "library:18130503",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-21T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130503"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:249995",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-21T00:00:00-08:00",
@@ -7690,6 +7723,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-family-festival/2026-12-21/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18000178",
+   "title": "Land of Candy",
+   "start": "2026-12-21T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000178"
     }
    ],
    "lovingReno": null
@@ -7730,6 +7793,96 @@
    }
   },
   {
+   "id": "library:17677369",
+   "title": "American Mahjong",
+   "start": "2026-12-21T10:00:00-08:00",
+   "end": "2026-12-21T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677369"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123986",
+   "title": "Book a Librarian",
+   "start": "2026-12-21T10:00:00-08:00",
+   "end": "2026-12-21T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123986"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:14579404",
+   "title": "Family Story Time",
+   "start": "2026-12-21T10:30:00-08:00",
+   "end": "2026-12-21T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14579404"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "discovery:43787",
    "title": "Last-minute Holiday Presents",
    "start": "2026-12-21T10:30:00-08:00",
@@ -7753,6 +7906,156 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/last-minute-holiday-presents/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17534512",
+   "title": "Baby Story Time",
+   "start": "2026-12-21T10:45:00-08:00",
+   "end": "2026-12-21T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17534512"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18124282",
+   "title": "Book a Librarian",
+   "start": "2026-12-21T11:30:00-08:00",
+   "end": "2026-12-21T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18124282"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17674020",
+   "title": "Kids Cafe Art a la Carte",
+   "start": "2026-12-21T11:30:00-08:00",
+   "end": "2026-12-21T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17674020"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17490354",
+   "title": "Winter Lego Camp: Gear Up For Speed",
+   "start": "2026-12-21T13:00:00-08:00",
+   "end": "2026-12-21T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17490354"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17269990",
+   "title": "The Cricut Club: Winter Greetings Wooden Signs",
+   "start": "2026-12-21T15:00:00-08:00",
+   "end": "2026-12-21T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17269990"
     }
    ],
    "lovingReno": null
