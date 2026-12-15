@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T18:30:33Z",
+ "at": "2026-12-15T21:30:35Z",
  "events": [
   {
    "id": "southtahoe:249989",
@@ -50,7 +50,12 @@
    "end": "2026-12-15T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
@@ -416,7 +421,12 @@
    "end": "2026-12-16T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
@@ -635,7 +645,12 @@
    "end": "2026-12-17T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
@@ -1076,7 +1091,12 @@
    "end": "2026-12-18T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
@@ -1521,7 +1541,12 @@
    "end": "2026-12-19T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
@@ -2592,7 +2617,12 @@
    "end": "2026-12-20T00:00:00-08:00",
    "allDay": true,
    "ongoing": false,
-   "venue": null,
+   "venue": {
+    "name": "Multiple Lake Tahoe Locations",
+    "address": "South Lake Tahoe, CA, 96150",
+    "lat": null,
+    "lon": null
+   },
    "area": "tahoe",
    "drive": "~75 min",
    "price": null,
