@@ -1,79 +1,6 @@
 {
- "at": "2026-12-16T06:30:32Z",
+ "at": "2026-12-16T09:30:32Z",
  "events": [
-  {
-   "id": "unr:54614391883051",
-   "title": "Basque Memory on Paper",
-   "start": "2026-12-15T09:00:00-08:00",
-   "end": "2026-12-15T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": true,
-   "venue": {
-    "name": "Jon Bilbao Basque Library",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/basque-memory-on-paper"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "arts & culture",
-    "basque library",
-    "community outreach",
-    "exhibitions (recurring)",
-    "university libraries",
-    "william a. douglass center for basque studies"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
-  {
-   "id": "unr:53614076219124",
-   "title": "Q2 Meeting with PBA & Non-Academic Unit Fiscal Officers",
-   "start": "2026-12-15T09:00:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "University of Nevada, Reno",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/q2-meeting-with-pba-non-academic-unit-fiscal-officers"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "unr:54684516687161",
    "title": "You Rock! Finals Break Lounge",
@@ -328,6 +255,84 @@
    "_tags": [
     "extended studies",
     "youth camps & programs"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54127914884964",
+   "title": "KIDS University Winter Break camps",
+   "start": "2026-12-22T09:00:00-08:00",
+   "end": "2026-12-22T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nell J. Redfield Campus Building A (RCA)",
+    "address": "18600 Wedge Parkway",
+    "lat": 39.39184,
+    "lon": -119.76401
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 260.0,
+    "max": 260.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/kids-university-winter-break-camps-6527"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "KIDS",
+   "_tags": [
+    "extended studies",
+    "youth camps & programs"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54657589276685",
+   "title": "Nevada Women's Basketball vs. LMU",
+   "start": "2026-12-22T14:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/nevada-womens-basketball-vs-lmu"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "athletics",
+    "nevada women's basketball"
    ],
    "_family": false,
    "_adult": false,
