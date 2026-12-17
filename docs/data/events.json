@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T09:30:33Z",
+ "generatedAt": "2026-12-17T12:30:33Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -8126,6 +8126,72 @@
    "lovingReno": null
   },
   {
+   "id": "library:17419126",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-24T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17419126"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
+   "id": "library:18130506",
+   "title": "Gift Wrapping Station",
+   "start": "2026-12-24T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18130506"
+    }
+   ],
+   "lovingReno": {
+    "title": "The Ultimate 2026-2027 Reno Winter Guide",
+    "url": "https://www.lovingreno.com/2026/11/the-ultimate-2026-2027-reno-winter.html"
+   }
+  },
+  {
    "id": "southtahoe:250065",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-24T00:00:00-08:00",
@@ -8177,6 +8243,66 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/lake-tahoe-gingerbread-house-competition/2026-12-24/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18000181",
+   "title": "Land of Candy",
+   "start": "2026-12-24T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000181"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123989",
+   "title": "Book a Librarian",
+   "start": "2026-12-24T10:00:00-08:00",
+   "end": "2026-12-24T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123989"
     }
    ],
    "lovingReno": null
@@ -8238,6 +8364,126 @@
    "lovingReno": null
   },
   {
+   "id": "library:15892063",
+   "title": "Baby Story Time",
+   "start": "2026-12-24T10:15:00-08:00",
+   "end": "2026-12-24T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15892063"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17017944",
+   "title": "Bilingual Story Time",
+   "start": "2026-12-24T10:15:00-08:00",
+   "end": "2026-12-24T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17017944"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17489545",
+   "title": "Baby Story Time",
+   "start": "2026-12-24T10:30:00-08:00",
+   "end": "2026-12-24T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17489545"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17270597",
+   "title": "Family Story Time",
+   "start": "2026-12-24T10:30:00-08:00",
+   "end": "2026-12-24T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17270597"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "discovery:43813",
    "title": "Last-minute Holiday Presents",
    "start": "2026-12-24T10:30:00-08:00",
@@ -8261,6 +8507,306 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/last-minute-holiday-presents-2026-12-24/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:10710660",
+   "title": "Toddler Time",
+   "start": "2026-12-24T10:30:00-08:00",
+   "end": "2026-12-24T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710660"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:15254103",
+   "title": "Toddler Time",
+   "start": "2026-12-24T10:30:00-08:00",
+   "end": "2026-12-24T11:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15254103"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17532334",
+   "title": "Toddler Time",
+   "start": "2026-12-24T10:30:00-08:00",
+   "end": "2026-12-24T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17532334"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123826",
+   "title": "Book a Librarian",
+   "start": "2026-12-24T11:00:00-08:00",
+   "end": "2026-12-24T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123826"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:14850399",
+   "title": "Toddler Time",
+   "start": "2026-12-24T11:00:00-08:00",
+   "end": "2026-12-24T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14850399"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17644290",
+   "title": "Kids Cafe LEGO Club",
+   "start": "2026-12-24T11:30:00-08:00",
+   "end": "2026-12-24T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17644290"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17050409",
+   "title": "Yarn Connection",
+   "start": "2026-12-24T14:00:00-08:00",
+   "end": "2026-12-24T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17050409"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:15406242",
+   "title": "CANCELLED Never Felt Better",
+   "start": "2026-12-24T15:00:00-08:00",
+   "end": "2026-12-24T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15406242"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:15254861",
+   "title": "CANCELLED - STEAM Thursday",
+   "start": "2026-12-24T16:00:00-08:00",
+   "end": "2026-12-24T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/15254861"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17531980",
+   "title": "Try It Thursday",
+   "start": "2026-12-24T16:00:00-08:00",
+   "end": "2026-12-24T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17531980"
     }
    ],
    "lovingReno": null
