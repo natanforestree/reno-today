@@ -1,46 +1,6 @@
 {
- "at": "2026-12-18T06:30:31Z",
+ "at": "2026-12-18T09:30:36Z",
  "events": [
-  {
-   "id": "unr:54614391884077",
-   "title": "Basque Memory on Paper",
-   "start": "2026-12-17T09:00:00-08:00",
-   "end": "2026-12-17T17:00:00-08:00",
-   "allDay": false,
-   "ongoing": true,
-   "venue": {
-    "name": "Jon Bilbao Basque Library",
-    "address": "University of Nevada, Reno, Reno, NV",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "unr",
-     "url": "https://events.unr.edu/event/basque-memory-on-paper"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "arts & culture",
-    "basque library",
-    "community outreach",
-    "exhibitions (recurring)",
-    "university libraries",
-    "william a. douglass center for basque studies"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "unr:54127914883939",
    "title": "KIDS University Winter Break camps",
@@ -226,6 +186,45 @@
    "_tags": [
     "arts & culture",
     "dementia engagement, education, and research (deer) program"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54127914887014",
+   "title": "KIDS University Winter Break camps",
+   "start": "2026-12-24T09:00:00-08:00",
+   "end": "2026-12-24T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nell J. Redfield Campus Building A (RCA)",
+    "address": "18600 Wedge Parkway",
+    "lat": 39.39184,
+    "lon": -119.76401
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 260.0,
+    "max": 260.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/kids-university-winter-break-camps-6527"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "KIDS",
+   "_tags": [
+    "extended studies",
+    "youth camps & programs"
    ],
    "_family": false,
    "_adult": false,
