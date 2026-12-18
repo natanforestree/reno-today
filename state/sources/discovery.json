@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T12:30:55Z",
+ "at": "2026-12-18T15:30:37Z",
  "events": [
   {
    "id": "discovery:43247",
@@ -66,6 +66,42 @@
    "_tags": [
     "hands-on activity",
     "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:24344",
+   "title": "Special Hours: Open Monday",
+   "start": "2026-12-21T10:00:00-08:00",
+   "end": "2026-12-21T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/special-hours-open-monday-winter-break/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "holiday hours",
+    "special hours"
    ],
    "_family": true,
    "_adult": false,

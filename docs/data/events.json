@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T12:30:55Z",
+ "generatedAt": "2026-12-18T15:30:37Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -4046,6 +4046,34 @@
     {
      "source": "library",
      "url": "https://events.washoecountylibrary.us/event/18123986"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "discovery:24344",
+   "title": "Special Hours: Open Monday",
+   "start": "2026-12-21T10:00:00-08:00",
+   "end": "2026-12-21T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/special-hours-open-monday-winter-break/"
     }
    ],
    "lovingReno": null
