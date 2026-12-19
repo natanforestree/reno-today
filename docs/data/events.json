@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:30:37Z",
+ "generatedAt": "2026-12-19T12:30:39Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -7692,7 +7692,10 @@
    },
    "area": "reno",
    "drive": null,
-   "price": null,
+   "price": {
+    "min": 51.0,
+    "max": 51.0
+   },
    "tier": "general",
    "hints": [
     "21+"
@@ -7701,6 +7704,10 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/laugh-factory-reno-nevada-12-26-2026/event/3900648EA97A27D2"
+    },
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/marc-yaffee-live-at-the-laugh-factory-renosilver-legacy/2026-12-26/"
     }
    ],
    "lovingReno": null

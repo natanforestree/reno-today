@@ -1,77 +1,6 @@
 {
- "at": "2026-12-19T06:30:34Z",
+ "at": "2026-12-19T12:30:39Z",
  "events": [
-  {
-   "id": "downtown:10005744",
-   "title": "HOME for the Holiday’s: Greater Nevada Field",
-   "start": "2026-12-18T17:00:00-08:00",
-   "end": "2026-12-18T21:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "greater nevada field",
-    "address": "250 Evans Ave, Reno, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/home-for-the-holidays-greater-nevada-field/2026-12-18/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "aces events"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "listing"
-  },
-  {
-   "id": "downtown:130270",
-   "title": "BLACK RABBIT & GRATEFUL CO. Anniversary Party",
-   "start": "2026-12-18T21:00:00-08:00",
-   "end": "2026-12-18T23:59:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Black Rabbit Mead Co.",
-    "address": null,
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/black-rabbit-grateful-co-anniversary-party/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "anniversary",
-    "brewery district events"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "listing"
-  },
   {
    "id": "downtown:10006065",
    "title": "Siamsa: A Celtic Christmas: Pioneer Center for the Performing Arts",
@@ -381,6 +310,42 @@
    "_tags": [
     "aces events"
    ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "listing"
+  },
+  {
+   "id": "downtown:10006056",
+   "title": "Marc Yaffee Live at The Laugh Factory Reno:Silver Legacy",
+   "start": "2026-12-26T19:30:00-08:00",
+   "end": "2026-12-26T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Silver Legacy Casino",
+    "address": "401 N. Virginia St, Reno, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 51.0,
+    "max": 51.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/marc-yaffee-live-at-the-laugh-factory-renosilver-legacy/2026-12-26/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [],
    "_family": false,
    "_adult": false,
    "_allAges": false,
