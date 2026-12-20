@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:30:35Z",
+ "generatedAt": "2026-12-20T15:30:35Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -6624,6 +6624,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:10710993",
+   "title": "Family Games Day",
+   "start": "2026-12-27T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710993"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:250068",
    "title": "Heavenly Holidays Family Festival",
    "start": "2026-12-27T00:00:00-08:00",
@@ -6675,6 +6705,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/lake-tahoe-gingerbread-house-competition/2026-12-27/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18000184",
+   "title": "Land of Candy",
+   "start": "2026-12-27T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000184"
     }
    ],
    "lovingReno": null
@@ -6799,6 +6859,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:14216305",
+   "title": "Sunday Funday",
+   "start": "2026-12-27T11:00:00-08:00",
+   "end": "2026-12-27T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14216305"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:246679",
    "title": "Marcus Ashley Gallery Meet the Artist Art Show",
    "start": "2026-12-27T12:00:00-08:00",
@@ -6852,6 +6942,36 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tea-with-an-edge-at-edge-restaurant-lounge/2026-12-27/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17677421",
+   "title": "Family Book Circle",
+   "start": "2026-12-27T14:00:00-08:00",
+   "end": "2026-12-27T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677421"
     }
    ],
    "lovingReno": null
