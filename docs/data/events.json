@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T09:30:38Z",
+ "generatedAt": "2026-12-21T12:30:36Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -6599,6 +6599,34 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-meet-your-favorite-characters-2/2026-12-28/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "downtown:10005773",
+   "title": "Boozy Book Hour @Karajillo Cafe (every Monday)",
+   "start": "2026-12-28T17:00:00-08:00",
+   "end": "2026-12-28T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Karajillo & Co",
+    "address": "50 N. Sierra st. suite102A, Reno, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/boozy-book-hour-karajillo-cafe-every-monday/2026-12-28/"
     }
    ],
    "lovingReno": null
