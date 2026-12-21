@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T15:30:37Z",
+ "generatedAt": "2026-12-21T18:30:36Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -6464,6 +6464,96 @@
    "lovingReno": null
   },
   {
+   "id": "library:18000185",
+   "title": "Land of Candy",
+   "start": "2026-12-28T00:00:00-08:00",
+   "end": null,
+   "allDay": true,
+   "ongoing": true,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18000185"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17677370",
+   "title": "American Mahjong",
+   "start": "2026-12-28T10:00:00-08:00",
+   "end": "2026-12-28T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677370"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123991",
+   "title": "Book a Librarian",
+   "start": "2026-12-28T10:00:00-08:00",
+   "end": "2026-12-28T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123991"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "discovery:43934",
    "title": "Special Hours: Open Monday",
    "start": "2026-12-28T10:00:00-08:00",
@@ -6520,6 +6610,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:14579405",
+   "title": "Family Story Time",
+   "start": "2026-12-28T10:30:00-08:00",
+   "end": "2026-12-28T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/14579405"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "discovery:43900",
    "title": "Open Build: Pom Pom Launcher",
    "start": "2026-12-28T10:30:00-08:00",
@@ -6543,6 +6663,36 @@
     {
      "source": "discovery",
      "url": "https://nvdm.org/event/open-build-pom-pom-launcher-2/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17534513",
+   "title": "Baby Story Time",
+   "start": "2026-12-28T10:45:00-08:00",
+   "end": "2026-12-28T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17534513"
     }
    ],
    "lovingReno": null
@@ -6576,6 +6726,126 @@
    "lovingReno": null
   },
   {
+   "id": "library:18124284",
+   "title": "Book a Librarian",
+   "start": "2026-12-28T11:30:00-08:00",
+   "end": "2026-12-28T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18124284"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17674051",
+   "title": "Kids Cafe Art a la Carte",
+   "start": "2026-12-28T11:30:00-08:00",
+   "end": "2026-12-28T12:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17674051"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17685401",
+   "title": "Acting Series for Teens (ages 12-18)",
+   "start": "2026-12-28T13:30:00-08:00",
+   "end": "2026-12-28T15:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17685401"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17355112",
+   "title": "Art Camp for Kids",
+   "start": "2026-12-28T14:00:00-08:00",
+   "end": "2026-12-28T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17355112"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:250041",
    "title": "Heavenly Holidays – Meet Your Favorite Characters",
    "start": "2026-12-28T14:00:00-08:00",
@@ -6599,6 +6869,66 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/heavenly-holidays-meet-your-favorite-characters-2/2026-12-28/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17270073",
+   "title": "Magic The Gathering Camp",
+   "start": "2026-12-28T15:00:00-08:00",
+   "end": "2026-12-28T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17270073"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17270047",
+   "title": "Sit and Stitch Fiber Arts Club",
+   "start": "2026-12-28T15:00:00-08:00",
+   "end": "2026-12-28T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17270047"
     }
    ],
    "lovingReno": null
