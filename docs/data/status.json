@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-23T06:30:37Z",
+ "generatedAt": "2026-12-23T09:30:36Z",
  "sources": {
   "ticketmaster": {
    "label": "Ticketmaster",
    "ok": true,
-   "count": 31,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "count": 28,
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "unr": {
    "label": "UNR events",
    "ok": true,
    "count": 6,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "wolfpack": {
    "label": "Nevada Wolf Pack",
    "ok": true,
    "count": 79,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "aces": {
    "label": "Reno Aces",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "library": {
@@ -38,23 +38,23 @@
   },
   "wcparks": {
    "label": "Washoe County Parks",
-   "ok": true,
+   "ok": false,
    "count": 6,
    "lastSuccess": "2026-12-23T06:30:37Z",
-   "error": null
+   "error": "HTTP 403 (https://tockify.com/wcparks)"
   },
   "standing": {
    "label": "Weekly regulars",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "discovery": {
    "label": "The Discovery",
    "ok": true,
-   "count": 11,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "count": 12,
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "reno": {
@@ -75,49 +75,49 @@
    "label": "Visit Carson City",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "southtahoe": {
    "label": "Visit Lake Tahoe",
    "ok": true,
-   "count": 99,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "count": 95,
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "vcity": {
    "label": "Virginia City",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "downtown": {
    "label": "Downtown Reno",
    "ok": true,
-   "count": 5,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "count": 4,
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   },
   "holland": {
    "label": "The Holland Project",
-   "ok": true,
+   "ok": false,
    "count": 2,
    "lastSuccess": "2026-12-23T06:30:37Z",
-   "error": null
+   "error": "not JSON: a web page (HTTP 200, text/html, 12355 bytes) (https://hollandreno.org/wp-json/tribe/events/v1/events)"
   },
   "lovingreno": {
    "label": "Loving Reno",
-   "ok": false,
-   "count": 0,
-   "lastSuccess": "2026-12-23T03:30:54Z",
-   "error": "HTTP 429 (https://www.lovingreno.com/feeds/posts/summary)"
+   "ok": true,
+   "count": 1,
+   "lastSuccess": "2026-12-23T09:30:36Z",
+   "error": null
   },
   "weather": {
    "label": "Weather (Open-Meteo)",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-23T06:30:37Z",
+   "lastSuccess": "2026-12-23T09:30:36Z",
    "error": null
   }
  }
