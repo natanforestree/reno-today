@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T06:30:35Z",
+ "at": "2026-12-27T09:30:36Z",
  "events": [
   {
    "id": "unr:54127914892138",
@@ -222,6 +222,45 @@
    "_tags": [
     "extended studies",
     "youth camps & programs"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "unr:54657608077119",
+   "title": "Nevada Women's Basketball vs. Wyoming",
+   "start": "2027-01-02T14:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Lawlor Events Center (LEC)",
+    "address": "University of Nevada, Reno, Reno, NV",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 10.0,
+    "max": 10.0
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "unr",
+     "url": "https://events.unr.edu/event/nevada-womens-basketball-vs-wyoming"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "athletics",
+    "nevada women's basketball"
    ],
    "_family": false,
    "_adult": false,
