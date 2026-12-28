@@ -1,42 +1,6 @@
 {
- "at": "2026-12-28T06:30:35Z",
+ "at": "2026-12-28T09:30:36Z",
  "events": [
-  {
-   "id": "discovery:43255",
-   "title": "Winter Pull Toys",
-   "start": "2026-12-27T10:30:00-08:00",
-   "end": "2026-12-27T16:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "The Discovery",
-    "address": "490 S. Center Street, Reno, NV, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "discovery",
-     "url": "https://nvdm.org/event/winter-pull-toys/2026-12-27/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "hands-on activity",
-    "maker project"
-   ],
-   "_family": true,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "organiser"
-  },
   {
    "id": "discovery:43934",
    "title": "Special Hours: Open Monday",
@@ -209,6 +173,42 @@
    "_tags": [
     "hands-on activity",
     "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:43935",
+   "title": "Special Hours: Open Monday",
+   "start": "2027-01-04T10:00:00-08:00",
+   "end": "2027-01-04T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/special-hours-open-monday-winter-break/2027-01-04/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "holiday hours",
+    "special hours"
    ],
    "_family": true,
    "_adult": false,
