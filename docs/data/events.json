@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T18:30:36Z",
+ "generatedAt": "2026-12-28T21:30:36Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -1831,7 +1831,7 @@
    "links": [
     {
      "source": "discovery",
-     "url": "https://nvdm.org/event/small-wonder-wednesday-2026-07-22/2026-12-30/"
+     "url": "https://nvdm.org/event/small-wonder-wednesday-2027/2026-12-30/"
     }
    ],
    "lovingReno": null
@@ -2866,34 +2866,6 @@
    "lovingReno": null
   },
   {
-   "id": "southtahoe:224024",
-   "title": "New Year’s Eve at Harrah’s and Caesars Republic Lake Tahoe",
-   "start": "2026-12-31T00:00:00-08:00",
-   "end": "2026-12-31T00:00:00-08:00",
-   "allDay": true,
-   "ongoing": false,
-   "venue": {
-    "name": "Caesars Republic & Harrah’s Lake Tahoe",
-    "address": "15 Hwy 50, Stateline, NV, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "daytime"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/new-years-eve-at-harrahs-and-caesars-republic-lake-tahoe/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "unr:54127914895213",
    "title": "KIDS University Winter Break camps",
    "start": "2026-12-31T09:00:00-08:00",
@@ -3794,6 +3766,42 @@
    "lovingReno": null
   },
   {
+   "id": "carson:81491",
+   "title": "New Years Eve! Dancing Through The Decades with Erika Malone’s Eminence!",
+   "start": "2026-12-31T19:00:00-08:00",
+   "end": "2026-12-31T23:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Nashville Social Club",
+    "address": "1105 S Carson St, Carson City, Nevada, 89701",
+    "lat": 39.15725,
+    "lon": -119.76644
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": {
+    "min": 49.95,
+    "max": 49.95
+   },
+   "tier": "general",
+   "hints": [
+    "music",
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/new-years-eve-dancing-through-the-decades-with-erika-malones-eminence/"
+    },
+    {
+     "source": "southtahoe",
+     "url": "https://visitlaketahoe.com/event/new-years-eve-party-at-the-tahoe-cocktail-corner/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "tm:1Ad0Z_FGkBtxwLr",
    "title": "Laugh Factory Presents Greg Morton",
    "start": "2026-12-31T19:30:00-08:00",
@@ -3902,35 +3910,6 @@
     {
      "source": "tm",
      "url": "https://www.ticketmaster.com/new-years-2027-novi-reno-nevada-12-31-2026/event/39006568FC5090B8"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:250776",
-   "title": "New Year’s Eve Celebration Party at Tessie’s Cocktails & Chords",
-   "start": "2026-12-31T20:00:00-08:00",
-   "end": "2027-01-01T01:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tessie’s Cocktails & Chords inside Caesars Republic",
-    "address": "18 US-50, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "music",
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/new-years-eve-at-tessies-cocktails-chords/"
     }
    ],
    "lovingReno": null
@@ -4135,60 +4114,6 @@
    "lovingReno": null
   },
   {
-   "id": "southtahoe:147364",
-   "title": "New Year’s Eve Party at the Tahoe Cocktail Corner",
-   "start": "2026-12-31T21:00:00-08:00",
-   "end": "2027-01-01T02:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Tahoe Cocktail Corner",
-    "address": "2042 Lake Tahoe Blvd, South lake Tahoe, California, 96150",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~75 min",
-   "price": null,
-   "tier": "general",
-   "hints": [
-    "21+"
-   ],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/new-years-eve-party-at-the-tahoe-cocktail-corner/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
-   "id": "southtahoe:40286",
-   "title": "New Year’s Eve Party on the Plaza at Golden Nugget Hotel & Casino Lake Tahoe",
-   "start": "2026-12-31T21:00:00-08:00",
-   "end": "2027-01-01T00:30:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Golden Nugget Lake Tahoe",
-    "address": "50 Hwy 50, Stateline, Nevada, 89449",
-    "lat": null,
-    "lon": null
-   },
-   "area": "tahoe",
-   "drive": "~70 min",
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "southtahoe",
-     "url": "https://visitlaketahoe.com/event/new-years-eve-at-golden-nugget-hotel-casino-lake-tahoe/"
-    }
-   ],
-   "lovingReno": null
-  },
-  {
    "id": "tm:1AyZkfyGkddWAxo",
    "title": "Laugh Factory Presents Greg Morton",
    "start": "2026-12-31T21:30:00-08:00",
@@ -4350,6 +4275,34 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/lake-tahoe-gingerbread-house-competition/2027-01-01/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "discovery:24676",
+   "title": "New Year’s Day: Museum Open",
+   "start": "2027-01-01T10:00:00-08:00",
+   "end": "2027-01-01T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/new-years-day-museum-open/"
     }
    ],
    "lovingReno": null

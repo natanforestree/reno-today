@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T18:30:36Z",
+ "at": "2026-12-28T21:30:36Z",
  "events": [
   {
    "id": "discovery:43934",
@@ -94,7 +94,7 @@
    "links": [
     {
      "source": "discovery",
-     "url": "https://nvdm.org/event/small-wonder-wednesday-2026-07-22/2026-12-30/"
+     "url": "https://nvdm.org/event/small-wonder-wednesday-2027/2026-12-30/"
     }
    ],
    "lovingReno": null,
@@ -173,6 +173,42 @@
    "_tags": [
     "hands-on activity",
     "maker project"
+   ],
+   "_family": true,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "discovery:24676",
+   "title": "New Year’s Day: Museum Open",
+   "start": "2027-01-01T10:00:00-08:00",
+   "end": "2027-01-01T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Discovery",
+    "address": "490 S. Center Street, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "discovery",
+     "url": "https://nvdm.org/event/new-years-day-museum-open/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "holiday hours",
+    "special hours"
    ],
    "_family": true,
    "_adult": false,
