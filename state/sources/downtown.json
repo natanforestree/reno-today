@@ -1,41 +1,6 @@
 {
- "at": "2026-12-29T06:30:41Z",
+ "at": "2026-12-29T09:30:36Z",
  "events": [
-  {
-   "id": "downtown:10005773",
-   "title": "Boozy Book Hour @Karajillo Cafe (every Monday)",
-   "start": "2026-12-28T17:00:00-08:00",
-   "end": "2026-12-28T20:00:00-08:00",
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Karajillo & Co",
-    "address": "50 N. Sierra st. suite102A, Reno, 89501",
-    "lat": null,
-    "lon": null
-   },
-   "area": "reno",
-   "drive": null,
-   "price": {
-    "free": true
-   },
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "downtown",
-     "url": "https://downtownreno.org/event/boozy-book-hour-karajillo-cafe-every-monday/2026-12-28/"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "listing"
-  },
   {
    "id": "downtown:128966",
    "title": "Gold ’N Silver Bar & Lounge NYE Celebration",
@@ -98,6 +63,43 @@
    "lovingReno": null,
    "_text": "",
    "_tags": [],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "listing"
+  },
+  {
+   "id": "downtown:130287",
+   "title": "Nutter Butter Bowl: National Bowling Stadium",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T20:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "National Bowling Stadium",
+    "address": "300 N Center St, Reno, NV, 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "downtown",
+     "url": "https://downtownreno.org/event/nutter-butter-bowl-national-bowling-stadium/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "animals",
+    "bowling",
+    "fundraiser"
+   ],
    "_family": false,
    "_adult": false,
    "_allAges": false,

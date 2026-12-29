@@ -1,79 +1,6 @@
 {
- "at": "2026-12-29T06:30:41Z",
+ "at": "2026-12-29T09:30:36Z",
  "events": [
-  {
-   "id": "tm:1A9Zk4fGkdlyE4G",
-   "title": "Cowboy Christmas",
-   "start": "2026-12-28T19:00:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Grand Sierra Resort and Casino",
-    "address": "2500 East Second Street, Reno, NV",
-    "lat": 39.52331,
-    "lon": -119.78102
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketmaster.com/cowboy-christmas-reno-nevada-12-28-2026/event/17006554EBE6754C"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "Children",
-   "_tags": [
-    "community/civic",
-    "miscellaneous"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "ticketing"
-  },
-  {
-   "id": "tm:1Ae0Z_bGkc6XosX",
-   "title": "The Red Jumpsuit Apparatus W/ Guests Too Close for Comfort & Decline T",
-   "start": "2026-12-28T19:30:00-08:00",
-   "end": null,
-   "allDay": false,
-   "ongoing": false,
-   "venue": {
-    "name": "Club Underground",
-    "address": "555 E 4th St, Reno, NV",
-    "lat": 39.53151,
-    "lon": -119.80658
-   },
-   "area": "reno",
-   "drive": null,
-   "price": null,
-   "tier": "general",
-   "hints": [],
-   "links": [
-    {
-     "source": "tm",
-     "url": "https://www.ticketweb.com/event/the-red-jumpsuit-apparatus-w-club-underground-tickets/15109763?REFERRAL_ID=tmfeed"
-    }
-   ],
-   "lovingReno": null,
-   "_text": "",
-   "_tags": [
-    "music",
-    "pop",
-    "rock"
-   ],
-   "_family": false,
-   "_adult": false,
-   "_allAges": false,
-   "_outdoor": false,
-   "_kind": "ticketing"
-  },
   {
    "id": "tm:1A9Zk4fGkdlBE4p",
    "title": "Cowboy Christmas",
@@ -757,6 +684,43 @@
     "magic & illusion"
    ],
    "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "ticketing"
+  },
+  {
+   "id": "tm:1A9Zk4sGkdshmDt",
+   "title": "Public Bowling Nutter Butter Rescue Pupper Project",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": null,
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "National Bowling Stadium",
+    "address": "300 University Way, Reno, NV",
+    "lat": 39.52994,
+    "lon": -119.81321
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "tm",
+     "url": "https://www.ticketmaster.com/public-bowling-nutter-butter-rescue-pupper-reno-nevada-01-05-2027/event/17006571F16EEEE9"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "family",
+    "miscellaneous",
+    "other"
+   ],
+   "_family": true,
    "_adult": false,
    "_allAges": false,
    "_outdoor": false,
