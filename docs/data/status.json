@@ -1,123 +1,123 @@
 {
- "generatedAt": "2026-12-30T06:30:34Z",
+ "generatedAt": "2026-12-30T09:30:48Z",
  "sources": {
   "ticketmaster": {
    "label": "Ticketmaster",
    "ok": true,
-   "count": 20,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "count": 18,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "unr": {
    "label": "UNR events",
    "ok": true,
-   "count": 7,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "count": 6,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "wolfpack": {
    "label": "Nevada Wolf Pack",
    "ok": true,
-   "count": 76,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "count": 74,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "aces": {
    "label": "Reno Aces",
    "ok": true,
    "count": 0,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "library": {
    "label": "Washoe County Library",
    "ok": true,
-   "count": 96,
-   "lastSuccess": "2026-12-29T18:30:57Z",
+   "count": 101,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "wcparks": {
    "label": "Washoe County Parks",
    "ok": true,
    "count": 6,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "standing": {
    "label": "Weekly regulars",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "discovery": {
    "label": "The Discovery",
    "ok": true,
-   "count": 6,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "count": 8,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "reno": {
    "label": "City of Reno",
    "ok": true,
-   "count": 199,
-   "lastSuccess": "2026-12-29T18:30:57Z",
+   "count": 201,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "sparks": {
    "label": "City of Sparks",
    "ok": true,
    "count": 30,
-   "lastSuccess": "2026-12-29T18:30:57Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "carson": {
    "label": "Visit Carson City",
    "ok": true,
    "count": 5,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "southtahoe": {
    "label": "Visit Lake Tahoe",
    "ok": true,
-   "count": 74,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "count": 65,
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "vcity": {
    "label": "Virginia City",
-   "ok": true,
+   "ok": false,
    "count": 0,
    "lastSuccess": "2026-12-30T06:30:34Z",
-   "error": null
+   "error": "not JSON: a bot-check page (HTTP 202, text/html, 297 bytes) (https://visitvirginiacitynv.com/wp-json/tribe/events/v1/events)"
   },
   "downtown": {
    "label": "Downtown Reno",
    "ok": true,
    "count": 3,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "holland": {
    "label": "The Holland Project",
-   "ok": true,
+   "ok": false,
    "count": 0,
    "lastSuccess": "2026-12-30T06:30:34Z",
-   "error": null
+   "error": "not JSON: a web page (HTTP 200, text/html, 12350 bytes) (https://hollandreno.org/wp-json/tribe/events/v1/events)"
   },
   "lovingreno": {
    "label": "Loving Reno",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   },
   "weather": {
    "label": "Weather (Open-Meteo)",
    "ok": true,
    "count": 1,
-   "lastSuccess": "2026-12-30T06:30:34Z",
+   "lastSuccess": "2026-12-30T09:30:48Z",
    "error": null
   }
  }
