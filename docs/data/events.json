@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T12:30:35Z",
+ "generatedAt": "2026-12-31T15:30:30Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -4733,6 +4733,36 @@
    "lovingReno": null
   },
   {
+   "id": "library:18123999",
+   "title": "Book a Librarian",
+   "start": "2027-01-07T10:00:00-08:00",
+   "end": "2027-01-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123999"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
    "id": "southtahoe:251913",
    "title": "Tipsy Putt Events",
    "start": "2027-01-07T10:00:00-08:00",
@@ -4757,6 +4787,690 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tipsy-putt-events/2027-01-07/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17324577",
+   "title": "Baby Story Time",
+   "start": "2027-01-07T10:15:00-08:00",
+   "end": "2027-01-07T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17324577"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17017946",
+   "title": "Bilingual Story Time",
+   "start": "2027-01-07T10:15:00-08:00",
+   "end": "2027-01-07T11:15:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17017946"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17489547",
+   "title": "Baby Story Time",
+   "start": "2027-01-07T10:30:00-08:00",
+   "end": "2027-01-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17489547"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17270599",
+   "title": "Family Story Time",
+   "start": "2027-01-07T10:30:00-08:00",
+   "end": "2027-01-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17270599"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:10710662",
+   "title": "Toddler Time",
+   "start": "2027-01-07T10:30:00-08:00",
+   "end": "2027-01-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710662"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17532336",
+   "title": "Toddler Time",
+   "start": "2027-01-07T10:30:00-08:00",
+   "end": "2027-01-07T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17532336"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17685505",
+   "title": "Toddler Time",
+   "start": "2027-01-07T10:30:00-08:00",
+   "end": "2027-01-07T11:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17685505"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18123832",
+   "title": "Book a Librarian",
+   "start": "2027-01-07T11:00:00-08:00",
+   "end": "2027-01-07T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18123832"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17415427",
+   "title": "Toddler Time",
+   "start": "2027-01-07T11:00:00-08:00",
+   "end": "2027-01-07T12:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17415427"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17050411",
+   "title": "Yarn Connection",
+   "start": "2027-01-07T14:00:00-08:00",
+   "end": "2027-01-07T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17050411"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17300808",
+   "title": "Crafternoon - Snowy Friends Paper Chains",
+   "start": "2027-01-07T15:00:00-08:00",
+   "end": "2027-01-07T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17300808"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17745192",
+   "title": "Book A Librarian",
+   "start": "2027-01-07T15:30:00-08:00",
+   "end": "2027-01-07T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17745192"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18076162",
+   "title": "STEAM Thursday: DIY Snow Experiment",
+   "start": "2027-01-07T15:30:00-08:00",
+   "end": "2027-01-07T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18076162"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17420009",
+   "title": "Tutoring and Homework Help",
+   "start": "2027-01-07T15:30:00-08:00",
+   "end": "2027-01-07T17:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17420009"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17280990",
+   "title": "IV Quad: Fabric Hand Warmers",
+   "start": "2027-01-07T16:00:00-08:00",
+   "end": "2027-01-07T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17280990"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17677442",
+   "title": "STEAM Thursday - Little STEAMers - Three Little Pigs Engineering Challenge",
+   "start": "2027-01-07T16:00:00-08:00",
+   "end": "2027-01-07T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17677442"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17535179",
+   "title": "Sparks Dungeons & Dragons",
+   "start": "2027-01-07T16:00:00-08:00",
+   "end": "2027-01-07T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sparks Library",
+    "address": "1125 12th St, Sparks, NV 89431",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17535179"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:9841358",
+   "title": "Thursday Craft Studio",
+   "start": "2027-01-07T16:00:00-08:00",
+   "end": "2027-01-07T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/9841358"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17531982",
+   "title": "Try It Thursday",
+   "start": "2027-01-07T16:00:00-08:00",
+   "end": "2027-01-07T17:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Northwest Reno Library",
+    "address": "2325 Robb Dr, Reno, NV 89523",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17531982"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17938757",
+   "title": "Stuffie Sleepover!",
+   "start": "2027-01-07T16:30:00-08:00",
+   "end": "2027-01-07T17:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17938757"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17512986",
+   "title": "Ayuda tecnológica para hispanohablantes",
+   "start": "2027-01-07T17:00:00-08:00",
+   "end": "2027-01-07T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17512986"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17415220",
+   "title": "Reserva un bibliotecario",
+   "start": "2027-01-07T17:00:00-08:00",
+   "end": "2027-01-07T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17415220"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17419341",
+   "title": "Dark Alleys: A True Crime Book Club",
+   "start": "2027-01-07T17:30:00-08:00",
+   "end": "2027-01-07T18:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17419341"
     }
    ],
    "lovingReno": null
