@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:30:42Z",
+ "generatedAt": "2026-12-31T12:30:35Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -4757,6 +4757,38 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/tipsy-putt-events/2027-01-07/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "holland:97448",
+   "title": "Open Mic Night",
+   "start": "2027-01-07T19:00:00-08:00",
+   "end": "2027-01-07T21:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "The Holland Project",
+    "address": "140 Vesta St, Reno, NV, 89502",
+    "lat": 39.50964,
+    "lon": -119.80367
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "min": 5.0,
+    "max": 5.0
+   },
+   "tier": "general",
+   "hints": [
+    "music",
+    "21+"
+   ],
+   "links": [
+    {
+     "source": "holland",
+     "url": "https://hollandreno.org/events/open-mic-jan27/"
     }
    ],
    "lovingReno": null
