@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:30:32Z",
+ "generatedAt": "2027-01-01T18:30:31Z",
  "timezone": "America/Los_Angeles",
  "events": [
   {
@@ -4111,6 +4111,334 @@
     {
      "source": "southtahoe",
      "url": "https://visitlaketahoe.com/event/karaoke-at-rojos-tavern/2027-01-07/"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:18124000",
+   "title": "Book a Librarian",
+   "start": "2027-01-08T10:00:00-08:00",
+   "end": "2027-01-08T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Senior Center Library",
+    "address": "1155 E 9th St, Reno, NV 89512",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/18124000"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17489646",
+   "title": "Bilingual Story Time",
+   "start": "2027-01-08T10:30:00-08:00",
+   "end": "2027-01-08T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17489646"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:10710784",
+   "title": "Toddler Time",
+   "start": "2027-01-08T10:30:00-08:00",
+   "end": "2027-01-08T11:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "little",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/10710784"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17270113",
+   "title": "Book a Librarian",
+   "start": "2027-01-08T11:00:00-08:00",
+   "end": "2027-01-08T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Incline Village Library",
+    "address": "845 Alder Ave, Incline Village, NV 89451",
+    "lat": null,
+    "lon": null
+   },
+   "area": "tahoe",
+   "drive": "~45 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17270113"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:16776315",
+   "title": "Bridge Group",
+   "start": "2027-01-08T13:00:00-08:00",
+   "end": "2027-01-08T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "South Valleys Library",
+    "address": "15650-A Wedge Pkwy, Reno, NV 89511",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/16776315"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17295909",
+   "title": "Booked for Chess",
+   "start": "2027-01-08T15:00:00-08:00",
+   "end": "2027-01-08T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Downtown Reno Library",
+    "address": "301 S Center St, Reno, NV 89501",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17295909"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "reno:516-202701081500",
+   "title": "Discovery Club!",
+   "start": "2027-01-08T15:00:00-08:00",
+   "end": "2027-01-08T16:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "3100 Dickerson Rd",
+    "address": "3100 Dickerson Rd, Reno, NV 89503",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": null,
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "reno",
+     "url": "https://www.reno.gov/calendar"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17761210",
+   "title": "Come in From the Cold Winter Movie Series: 'Frozen'",
+   "start": "2027-01-08T15:30:00-08:00",
+   "end": "2027-01-08T17:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17761210"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17415514",
+   "title": "Crafternoon: Paint a Snowflake",
+   "start": "2027-01-08T15:30:00-08:00",
+   "end": "2027-01-08T16:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Sierra View Library",
+    "address": "4001 S Virginia St, Reno, NV 89502",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17415514"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:17546336",
+   "title": "North Valleys Game Night!",
+   "start": "2027-01-08T15:30:00-08:00",
+   "end": "2027-01-08T17:30:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "North Valleys Library",
+    "address": "1075 N Hills Blvd Ste 340, Reno, NV 89506",
+    "lat": null,
+    "lon": null
+   },
+   "area": "reno",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/17546336"
+    }
+   ],
+   "lovingReno": null
+  },
+  {
+   "id": "library:11958802",
+   "title": "Dungeons & Dragons",
+   "start": "2027-01-08T16:00:00-08:00",
+   "end": "2027-01-08T18:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Spanish Springs Library",
+    "address": "7100A Pyramid Hwy, Sparks, NV 89436",
+    "lat": null,
+    "lon": null
+   },
+   "area": "sparks",
+   "drive": null,
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [
+    "daytime"
+   ],
+   "links": [
+    {
+     "source": "library",
+     "url": "https://events.washoecountylibrary.us/event/11958802"
     }
    ],
    "lovingReno": null
