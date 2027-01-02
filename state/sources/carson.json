@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T06:30:35Z",
+ "at": "2027-01-02T09:30:31Z",
  "events": [
   {
    "id": "carson:80516",
@@ -62,6 +62,44 @@
     "things to do",
     "what to do in carson city",
     "winter activities"
+   ],
+   "_family": false,
+   "_adult": false,
+   "_allAges": false,
+   "_outdoor": false,
+   "_kind": "organiser"
+  },
+  {
+   "id": "carson:10006292",
+   "title": "Saturday Night Star Parties",
+   "start": "2027-01-09T18:30:00-08:00",
+   "end": "2027-01-09T23:00:00-08:00",
+   "allDay": false,
+   "ongoing": false,
+   "venue": {
+    "name": "Jack C. Davis Observatory",
+    "address": "2699 Vanpatten Ave, NV, 89703",
+    "lat": 39.18627,
+    "lon": -119.79616
+   },
+   "area": "carson",
+   "drive": "~35 min",
+   "price": {
+    "free": true
+   },
+   "tier": "general",
+   "hints": [],
+   "links": [
+    {
+     "source": "carson",
+     "url": "https://visitcarsoncity.com/events/saturday-night-star-parties/2027-01-09/"
+    }
+   ],
+   "lovingReno": null,
+   "_text": "",
+   "_tags": [
+    "night life",
+    "workshops/classes"
    ],
    "_family": false,
    "_adult": false,
